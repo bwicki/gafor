@@ -76,23 +76,23 @@ GAFOR Bereich RWZ Essen 29.11.2026
 
 Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
-31  Niederrheinisches Tiefland  O ISOL RA  O OCNL RA  D1 OCNL RA
+31  Niederrheinisches Tiefland  O ISOL RA  D1 OCNL RA  D1 OCNL RA
 
-32  Münsterland  O ISOL RA  O OCNL RA  D1 OCNL RA
+32  Münsterland  O ISOL RA  D1 OCNL RA  D1 OCNL RA
 
-33  Ruhrgebiet und Ostwestfalen  C ISOL RA  C ISOL RA  D1 OCNL RA
+33  Ruhrgebiet und Ostwestfalen  C ISOL RA  D1 ISOL RA  D1 OCNL RA
 
-34  Niederrheinische Bucht  O ISOL RA  O OCNL RA  D1 OCNL RA
+34  Niederrheinische Bucht  O ISOL RA  D1 OCNL RA  D1 OCNL RA
 
-35  Bergisches Land  O ISOL RA  C OCNL RA  M2 OCNL FZRA
+35  Bergisches Land  O ISOL RA  D1 ISOL FZRA  M2 OCNL FZRA
 
-36  Sauerland  M2 ISOL FZFG  C ISOL RA  O OCNL FZRA
+36  Sauerland  M2 ISOL FZFG  O ISOL FZRA  D1 OCNL FZRA
 
 37  Eifel  O ISOL FZRA  M5 OCNL FZRA  X ISOL FZRA
 
 38  Neuwieder Becken  C  C ISOL RA  O OCNL RA
 
-39  Westerwald  M2 ISOL FZFG  C  O OCNL FZRA
+39  Westerwald  M2 ISOL FZFG  C ISOL FZRA  O OCNL FZRA
 
 GAFOR-Einstufung FWZ Frankfurt
 
@@ -138,15 +138,15 @@ Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
 57  Oberfranken  M2  M2  M2
 
-58  Frankenwald und Fichtelgebirge  X  X  X
+58  Frankenwald und Fichtelgebirge  X  M2  X
 
-62  Schwäbische Alb  X  X  O
+62  Schwäbische Alb  X  O  O
 
 63  Fränkische Alb  X  X  X
 
 64  Oberpfälzer Wald  X  X  X
 
-71  Bodenseeraum  M2  O  O
+71  Bodenseeraum  X  X  O
 
 72  Schwäbische Hochebene  X  O  O
 
