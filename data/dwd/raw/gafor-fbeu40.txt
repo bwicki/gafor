@@ -6,9 +6,9 @@ GAFOR Bereich LBZ Hamburg 11.12.2026
 
 Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
-00  Deutsche Bucht  O ISOL SHRA  O ISOL SHRA  C
+00  Deutsche Bucht  O ISOL TSGS  O ISOL SHRA  C
 
-01  Ostfriesland  O ISOL TSGS  O ISOL SHRA  O ISOL SHRA
+01  Ostfriesland  O ISOL TSGS  O ISOL TSGS  O ISOL SHRA
 
 02  Nordfriesland-Dithmarschen  O ISOL SHRA  C  C
 
@@ -20,11 +20,11 @@ Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
 06  Lüneburger Heide  M2 ISOL TSGS  D1 ISOL SHRA  O
 
-07  Westliches Niedersachsen  D1 ISOL SHRA  D1 ISOL SHRA  O ISOL SHRA
+07  Westliches Niedersachsen  D1 ISOL TSGS  D1 ISOL SHRA  O ISOL SHRA
 
 08  Hannover und Braunschweig  M2 ISOL TSGS  M2 ISOL TSGS  D1 ISOL SHRA
 
-09  Teutoburger Wald  M2 ISOL SHRA  M2 ISOL SHRA  M2 ISOL SHRA
+09  Teutoburger Wald  M2 ISOL TSGS  M2 ISOL SHRA  M2 ISOL SHRA
 
 10  Weser-Leine-Bergland  M2 ISOL TSGS  M2 ISOL TSGS  M2 ISOL TSSN
 
@@ -76,53 +76,53 @@ GAFOR Bereich RWZ Essen 11.12.2026
 
 Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
 
-31  Niederrheinisches Tiefland  O ISOL SHRA  O ISOL SHRA  O ISOL SHRA
+31  Niederrheinisches Tiefland  O ISOL SHRA  O ISOL TSRA  O ISOL TSRA
 
-32  Münsterland  O ISOL SHRA  O ISOL TSRA  O ISOL TSRA
+32  Münsterland  O ISOL TSRA  O ISOL TSRA  O ISOL TSRA
 
 33  Ruhrgebiet und Ostwestfalen  D1 ISOL SHRA  O ISOL TSRA  D1 ISOL TSRA
 
-34  Niederrheinische Bucht  O ISOL SHRA  O ISOL SHRA  O ISOL SHRA
+34  Niederrheinische Bucht  O ISOL SHRA  O ISOL TSRA  O ISOL TSRA
 
-35  Bergisches Land  M2 ISOL SHRA  D1 ISOL SHRA  M2 ISOL SHRA
+35  Bergisches Land  M2 ISOL SHRA  D1 ISOL TSRA  M2 ISOL TSRA
 
-36  Sauerland  X OCNL SHSN  X ISOL SHSN  X ISOL TSSN
+36  Sauerland  X OCNL SHSN  X ISOL TSSN  X ISOL TSSN
 
-37  Eifel  M5 ISOL SHSN  X ISOL SHSN  X ISOL SHSN
+37  Eifel  M5 ISOL SHSN  M5 ISOL SHSN  M5 ISOL SHSN
 
 38  Neuwieder Becken  O ISOL SHRA  D1 ISOL SHRA  O ISOL SHRA
 
-39  Westerwald  X ISOL SHSN  X ISOL SHSN  X ISOL SHSN
+39  Westerwald  X ISOL SHSN  X ISOL TSSN  X ISOL TSSN
 
 GAFOR-Einstufung FWZ Frankfurt
 
-GAFOR Bereich FWZ Frankfurt 11.12.2026
+GAFOR Bereich FWZ Frankfurt 12.12.2026
 
-Gebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC
+Gebiet  Name  06-08 UTC  08-10 UTC  10-12 UTC
 
-41  Hunsrück  M2 ISOL SHRA  M2 ISOL SHSN  M2 ISOL SHSN
+41  Hunsrück  X ISOL DZRA  M2 ISOL DZRA  D1 ISOL DZRA
 
-42  Taunus  M2 ISOL SHSN  M2 ISOL SHSN  M2 ISOL SHSN
+42  Taunus  M5 ISOL DZRA  M2 ISOL DZRA  D1 ISOL DZRA
 
-43  Nordhessisches Bergland und Vogelsberg  M2 ISOL SHRA  M2 ISOL SHRA  M2 ISOL SHSN
+43  Nordhessisches Bergland und Vogelsberg  M5 ISOL DZRA  M2 ISOL DZRA  D1 ISOL DZRA
 
-44  Rheinpfalz und Saarland  O  D1  M2 ISOL SHRA
+44  Rheinpfalz und Saarland  X ISOL DZRA  M2 ISOL DZRA  D1 ISOL DZRA
 
-45  Rhein-Main-Gebiet und Wetterau  O ISOL SHRA  O ISOL SHRA  D1 ISOL SHRA
+45  Rhein-Main-Gebiet und Wetterau  D1 ISOL DZRA  D1 ISOL DZRA  O ISOL DZRA
 
-46  Odenwald und Spessart  D1 ISOL SHRA  D1 ISOL SHRA  M2 ISOL SHSN
+46  Odenwald und Spessart  X ISOL DZRA  M2 ISOL DZRA  D1 ISOL DZRA
 
-47  Rhön  X ISOL SHSN  X ISOL SHSN  X ISOL SHSN
+47  Rhön  X ISOL DZRA  X ISOL DZRA  M2 ISOL DZRA
 
-50  Südlicher Oberrheingraben  O  O  O ISOL SHRA
+50  Südlicher Oberrheingraben  D1 ISOL DZRA  D1 ISOL DZRA  O ISOL DZRA
 
-51  Mittlerer Oberrheingraben  O  O  O ISOL SHRA
+51  Mittlerer Oberrheingraben  D1 ISOL DZRA  D1 ISOL DZRA  O ISOL DZRA
 
-52  Kraichgau  O  O  O ISOL SHRA
+52  Kraichgau  M2 ISOL DZRA  D1 ISOL DZRA  O ISOL DZRA
 
-53  Oberer und mittlerer Neckarraum  O  O  O ISOL SHSN
+53  Oberer und mittlerer Neckarraum  D1 ISOL DZRA  D1 ISOL DZRA  O ISOL DZRA
 
-61  Schwarzwald  X  X  X ISOL SHSN
+61  Schwarzwald  X ISOL DZRA  X ISOL DZRA  M2 ISOL DZRA
 
 GAFOR-Einstufung LBZ Muenchen
 
