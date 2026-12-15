@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-14T14:40:40.333Z",
+ "generated": "2026-12-15T11:44:46.393Z",
  "gafor": {
   "EDZH": {
-   "title": "GAFOR Bereich LBZ Hamburg 14.12.2026",
+   "title": "GAFOR Bereich LBZ Hamburg 15.12.2026",
    "bereich": "LBZ Hamburg",
    "office": "EDZH",
    "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/luftsportberichte/fbeu40_node.html",
-   "issued": "2026-12-14T12:00:00.000Z",
-   "fetched": "2026-12-14T14:38:38.773Z",
+   "issued": "2026-12-15T12:00:00.000Z",
+   "fetched": "2026-12-15T11:44:10.592Z",
    "periods": [
     "12-14",
     "14-16",
@@ -16,22 +16,22 @@
    "areas": {
     "10": [
      "X",
-     "M5",
-     "M5"
+     "M2",
+     "D1"
     ],
     "00": [
-     "D4",
-     "M5",
+     "X",
+     "X",
      "X"
     ],
     "01": [
-     "M5",
-     "M8",
+     "X",
+     "X",
      "X"
     ],
     "02": [
      "X",
-     "M8",
+     "X",
      "X"
     ],
     "03": [
@@ -45,87 +45,87 @@
      "X"
     ],
     "05": [
+     "X",
      "M5",
-     "M8",
-     "X"
+     "M5"
     ],
     "06": [
      "X",
      "X",
-     "X"
+     "M5"
     ],
     "07": [
+     "X",
      "M5",
-     "M5",
-     "M8"
+     "D1"
     ],
     "08": [
-     "M8",
+     "X",
      "M5",
-     "M5"
+     "D1"
     ],
     "09": [
      "X",
-     "M8",
-     "M8"
+     "M2",
+     "D1"
     ]
    },
    "details": {
     "10": {
      "codes": [
       "X",
-      "M5",
-      "M5"
+      "M2",
+      "D1"
      ],
      "name": "Weser-Leine-Bergland",
      "remarks": [
-      "ISOL RADZ",
-      "ISOL RADZ",
-      "ISOL RADZ"
+      "ISOL DZ",
+      "",
+      ""
      ],
-     "remark": "ISOL RADZ · ISOL RADZ · ISOL RADZ"
+     "remark": "ISOL DZ"
     },
     "00": {
      "codes": [
-      "D4",
-      "M5",
+      "X",
+      "X",
       "X"
      ],
      "name": "Deutsche Bucht",
      "remarks": [
-      "ISOL RADZ",
-      "ISOL RADZ",
-      "ISOL RADZ"
+      "ISOL DZ",
+      "ISOL DZ",
+      "ISOL DZ"
      ],
-     "remark": "ISOL RADZ · ISOL RADZ · ISOL RADZ"
+     "remark": "ISOL DZ · ISOL DZ · ISOL DZ"
     },
     "01": {
      "codes": [
-      "M5",
-      "M8",
+      "X",
+      "X",
       "X"
      ],
      "name": "Ostfriesland",
      "remarks": [
-      "ISOL RADZ",
-      "ISOL RADZ",
-      "ISOL RADZ"
+      "ISOL DZ",
+      "ISOL DZ",
+      "ISOL DZ"
      ],
-     "remark": "ISOL RADZ · ISOL RADZ · ISOL RADZ"
+     "remark": "ISOL DZ · ISOL DZ · ISOL DZ"
     },
     "02": {
      "codes": [
       "X",
-      "M8",
+      "X",
       "X"
      ],
      "name": "Nordfriesland-Dithmarschen",
      "remarks": [
-      "ISOL RADZ",
-      "ISOL RADZ",
-      "ISOL RADZ"
+      "ISOL DZ",
+      "ISOL DZ",
+      "ISOL DZ"
      ],
-     "remark": "ISOL RADZ · ISOL RADZ · ISOL RADZ"
+     "remark": "ISOL DZ · ISOL DZ · ISOL DZ"
     },
     "03": {
      "codes": [
@@ -135,11 +135,11 @@
      ],
      "name": "Schleswig-Holsteinische Geest",
      "remarks": [
-      "ISOL RADZ",
-      "ISOL RADZ",
-      "ISOL RADZ"
+      "ISOL DZ",
+      "ISOL DZ",
+      "ISOL DZ"
      ],
-     "remark": "ISOL RADZ · ISOL RADZ · ISOL RADZ"
+     "remark": "ISOL DZ · ISOL DZ · ISOL DZ"
     },
     "04": {
      "codes": [
@@ -149,92 +149,91 @@
      ],
      "name": "Schleswig-Holsteinisches Hügelland",
      "remarks": [
-      "ISOL RADZ",
-      "ISOL RADZ",
-      "ISOL RADZ"
+      "ISOL DZ",
+      "ISOL DZ",
+      "ISOL DZ"
      ],
-     "remark": "ISOL RADZ · ISOL RADZ · ISOL RADZ"
+     "remark": "ISOL DZ · ISOL DZ · ISOL DZ"
     },
     "05": {
      "codes": [
+      "X",
       "M5",
-      "M8",
-      "X"
+      "M5"
      ],
      "name": "Nordwestliches Niedersachsen",
      "remarks": [
-      "ISOL RADZ",
-      "ISOL RADZ",
-      "ISOL RADZ"
+      "ISOL DZ",
+      "ISOL DZ",
+      ""
      ],
-     "remark": "ISOL RADZ · ISOL RADZ · ISOL RADZ"
+     "remark": "ISOL DZ · ISOL DZ"
     },
     "06": {
      "codes": [
       "X",
       "X",
-      "X"
+      "M5"
      ],
      "name": "Lüneburger Heide",
      "remarks": [
-      "ISOL RADZ",
-      "ISOL RADZ",
-      "ISOL RADZ"
+      "ISOL DZ",
+      "ISOL DZ",
+      "ISOL DZ"
      ],
-     "remark": "ISOL RADZ · ISOL RADZ · ISOL RADZ"
+     "remark": "ISOL DZ · ISOL DZ · ISOL DZ"
     },
     "07": {
      "codes": [
+      "X",
       "M5",
-      "M5",
-      "M8"
+      "D1"
      ],
      "name": "Westliches Niedersachsen",
      "remarks": [
-      "ISOL RADZ",
-      "ISOL RADZ",
-      "ISOL RADZ"
+      "ISOL DZ",
+      "",
+      ""
      ],
-     "remark": "ISOL RADZ · ISOL RADZ · ISOL RADZ"
+     "remark": "ISOL DZ"
     },
     "08": {
      "codes": [
-      "M8",
+      "X",
       "M5",
-      "M5"
+      "D1"
      ],
      "name": "Hannover und Braunschweig",
      "remarks": [
-      "ISOL RADZ",
-      "ISOL RADZ",
-      "ISOL RADZ"
+      "ISOL DZ",
+      "ISOL DZ",
+      ""
      ],
-     "remark": "ISOL RADZ · ISOL RADZ · ISOL RADZ"
+     "remark": "ISOL DZ · ISOL DZ"
     },
     "09": {
      "codes": [
       "X",
-      "M8",
-      "M8"
+      "M2",
+      "D1"
      ],
      "name": "Teutoburger Wald",
      "remarks": [
-      "ISOL RADZ",
-      "ISOL RADZ",
-      "ISOL RADZ"
-     ],
-     "remark": "ISOL RADZ · ISOL RADZ · ISOL RADZ"
+      "",
+      "",
+      ""
+     ]
     }
    },
-   "text": "GAFOR-Einstufung LBZ Hamburg\n\nGAFOR Bereich LBZ Hamburg 14.12.2026\n\nGebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC\n\n00  Deutsche Bucht  D4 ISOL RADZ  M5 ISOL RADZ  X ISOL RADZ\n\n01  Ostfriesland  M5 ISOL RADZ  M8 ISOL RADZ  X ISOL RADZ\n\n02  Nordfriesland-Dithmarschen  X ISOL RADZ  M8 ISOL RADZ  X ISOL RADZ\n\n03  Schleswig-Holsteinische Geest  X ISOL RADZ  X ISOL RADZ  X ISOL RADZ\n\n04  Schleswig-Holsteinisches Hügelland  X ISOL RADZ  X ISOL RADZ  X ISOL RADZ\n\n05  Nordwestliches Niedersachsen  M5 ISOL RADZ  M8 ISOL RADZ  X ISOL RADZ\n\n06  Lüneburger Heide  X ISOL RADZ  X ISOL RADZ  X ISOL RADZ\n\n07  Westliches Niedersachsen  M5 ISOL RADZ  M5 ISOL RADZ  M8 ISOL RADZ\n\n08  Hannover und Braunschweig  M8 ISOL RADZ  M5 ISOL RADZ  M5 ISOL RADZ\n\n09  Teutoburger Wald  X ISOL RADZ  M8 ISOL RADZ  M8 ISOL RADZ\n\n10  Weser-Leine-Bergland  X ISOL RADZ  M5 ISOL RADZ  M5 ISOL RADZ\n"
+   "text": "GAFOR-Einstufung LBZ Hamburg\n\nGAFOR Bereich LBZ Hamburg 15.12.2026\n\nGebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC\n\n00  Deutsche Bucht  X ISOL DZ  X ISOL DZ  X ISOL DZ\n\n01  Ostfriesland  X ISOL DZ  X ISOL DZ  X ISOL DZ\n\n02  Nordfriesland-Dithmarschen  X ISOL DZ  X ISOL DZ  X ISOL DZ\n\n03  Schleswig-Holsteinische Geest  X ISOL DZ  X ISOL DZ  X ISOL DZ\n\n04  Schleswig-Holsteinisches Hügelland  X ISOL DZ  X ISOL DZ  X ISOL DZ\n\n05  Nordwestliches Niedersachsen  X ISOL DZ  M5 ISOL DZ  M5\n\n06  Lüneburger Heide  X ISOL DZ  X ISOL DZ  M5 ISOL DZ\n\n07  Westliches Niedersachsen  X ISOL DZ  M5  D1\n\n08  Hannover und Braunschweig  X ISOL DZ  M5 ISOL DZ  D1\n\n09  Teutoburger Wald  X  M2  D1\n\n10  Weser-Leine-Bergland  X ISOL DZ  M2  D1\n"
   },
   "EDZB": {
-   "title": "GAFOR Bereich LBZ Berlin 14.12.2026",
+   "title": "GAFOR Bereich LBZ Berlin 15.12.2026",
    "bereich": "LBZ Berlin",
    "office": "EDZB",
    "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/luftsportberichte/fbeu40_node.html",
-   "issued": "2026-12-14T12:00:00.000Z",
-   "fetched": "2026-12-14T14:38:38.773Z",
+   "issued": "2026-12-15T12:00:00.000Z",
+   "fetched": "2026-12-15T11:44:10.593Z",
    "periods": [
     "12-14",
     "14-16",
@@ -242,14 +241,14 @@
    ],
    "areas": {
     "11": [
-     "D1",
+     "X",
      "X",
      "X"
     ],
     "12": [
-     "C",
-     "C",
-     "C"
+     "X",
+     "X",
+     "X"
     ],
     "13": [
      "X",
@@ -257,39 +256,39 @@
      "X"
     ],
     "14": [
-     "D1",
-     "M5",
+     "X",
+     "X",
      "X"
     ],
     "15": [
      "X",
-     "X",
-     "X"
+     "M5",
+     "M5"
     ],
     "16": [
      "X",
-     "X",
-     "X"
+     "M5",
+     "M5"
     ],
     "17": [
      "X",
      "X",
-     "X"
+     "M8"
     ],
     "18": [
-     "O",
-     "M5",
+     "X",
+     "X",
      "X"
     ],
     "19": [
      "X",
      "X",
-     "X"
+     "M5"
     ],
     "20": [
-     "M5",
-     "D4",
-     "M7"
+     "M2",
+     "M2",
+     "M2"
     ],
     "21": [
      "X",
@@ -297,29 +296,29 @@
      "X"
     ],
     "22": [
-     "M5",
-     "D4",
+     "D1",
+     "D1",
      "D4"
     ],
     "23": [
-     "X",
-     "X",
-     "X"
+     "M5",
+     "M5",
+     "M5"
     ],
     "24": [
      "M2",
-     "D4",
-     "D4"
+     "M2",
+     "M2"
     ],
     "25": [
-     "M5",
-     "M7",
-     "M7"
+     "D1",
+     "D1",
+     "D1"
     ],
     "26": [
-     "X",
      "M5",
-     "M8"
+     "M5",
+     "M5"
     ],
     "27": [
      "X",
@@ -335,31 +334,31 @@
    "details": {
     "11": {
      "codes": [
-      "D1",
+      "X",
       "X",
       "X"
      ],
      "name": "Mecklenburgisches Tiefland",
      "remarks": [
-      "ISOL SN",
-      "ISOL FZRA",
-      "ISOL FZRA"
+      "ISOL DZ",
+      "ISOL DZRA",
+      "ISOL DZRA"
      ],
-     "remark": "ISOL SN · ISOL FZRA · ISOL FZRA"
+     "remark": "ISOL DZ · ISOL DZRA · ISOL DZRA"
     },
     "12": {
      "codes": [
-      "C",
-      "C",
-      "C"
+      "X",
+      "X",
+      "X"
      ],
      "name": "Vorpommern",
      "remarks": [
-      "",
-      "",
-      "ISOL FZRA"
+      "ISOL DZ",
+      "ISOL DZRA",
+      "ISOL DZRA"
      ],
-     "remark": "ISOL FZRA"
+     "remark": "ISOL DZ · ISOL DZRA · ISOL DZRA"
     },
     "13": {
      "codes": [
@@ -369,109 +368,109 @@
      ],
      "name": "Westliche Mecklenburgische Seenplatte und Prignitz",
      "remarks": [
-      "ISOL RADZ",
-      "ISOL FZRA",
-      "ISOL FZRA"
+      "ISOL DZ",
+      "ISOL DZRA",
+      "ISOL DZRA"
      ],
-     "remark": "ISOL RADZ · ISOL FZRA · ISOL FZRA"
+     "remark": "ISOL DZ · ISOL DZRA · ISOL DZRA"
     },
     "14": {
      "codes": [
-      "D1",
-      "M5",
+      "X",
+      "X",
       "X"
      ],
      "name": "Östliche Mecklenburgische Seenplatte und Uckermark",
      "remarks": [
-      "",
-      "ISOL FZRA",
-      "ISOL FZRA"
+      "ISOL DZ",
+      "ISOL DZRA",
+      "ISOL DZRA"
      ],
-     "remark": "ISOL FZRA · ISOL FZRA"
+     "remark": "ISOL DZ · ISOL DZRA · ISOL DZRA"
     },
     "15": {
      "codes": [
       "X",
-      "X",
-      "X"
+      "M5",
+      "M5"
      ],
      "name": "Altmark",
      "remarks": [
-      "ISOL RASN",
       "ISOL RADZ",
-      "ISOL RADZ"
+      "ISOL DZRA",
+      "ISOL DZRA"
      ],
-     "remark": "ISOL RASN · ISOL RADZ · ISOL RADZ"
+     "remark": "ISOL RADZ · ISOL DZRA · ISOL DZRA"
     },
     "16": {
      "codes": [
       "X",
-      "X",
-      "X"
+      "M5",
+      "M5"
      ],
      "name": "Fläming",
-     "remarks": [
-      "ISOL RASN",
-      "ISOL RADZ",
-      "ISOL RADZ"
-     ],
-     "remark": "ISOL RASN · ISOL RADZ · ISOL RADZ"
-    },
-    "17": {
-     "codes": [
-      "X",
-      "X",
-      "X"
-     ],
-     "name": "Havelland",
-     "remarks": [
-      "ISOL RASN",
-      "ISOL RASN",
-      "ISOL RADZ"
-     ],
-     "remark": "ISOL RASN · ISOL RASN · ISOL RADZ"
-    },
-    "18": {
-     "codes": [
-      "O",
-      "M5",
-      "X"
-     ],
-     "name": "Barnim und Oderbruch",
-     "remarks": [
-      "",
-      "",
-      "ISOL SN"
-     ],
-     "remark": "ISOL SN"
-    },
-    "19": {
-     "codes": [
-      "X",
-      "X",
-      "X"
-     ],
-     "name": "Dahme-Spree-Gebiet und Gubener Waldland",
-     "remarks": [
-      "",
-      "",
-      "ISOL RADZ"
-     ],
-     "remark": "ISOL RADZ"
-    },
-    "20": {
-     "codes": [
-      "M5",
-      "D4",
-      "M7"
-     ],
-     "name": "Magdeburger Börde und Nördliches Harzvorland",
      "remarks": [
       "ISOL RADZ",
       "ISOL RADZ",
       "ISOL RADZ"
      ],
      "remark": "ISOL RADZ · ISOL RADZ · ISOL RADZ"
+    },
+    "17": {
+     "codes": [
+      "X",
+      "X",
+      "M8"
+     ],
+     "name": "Havelland",
+     "remarks": [
+      "ISOL DZ",
+      "ISOL DZRA",
+      "ISOL DZRA"
+     ],
+     "remark": "ISOL DZ · ISOL DZRA · ISOL DZRA"
+    },
+    "18": {
+     "codes": [
+      "X",
+      "X",
+      "X"
+     ],
+     "name": "Barnim und Oderbruch",
+     "remarks": [
+      "ISOL DZ",
+      "ISOL DZRA",
+      "ISOL DZRA"
+     ],
+     "remark": "ISOL DZ · ISOL DZRA · ISOL DZRA"
+    },
+    "19": {
+     "codes": [
+      "X",
+      "X",
+      "M5"
+     ],
+     "name": "Dahme-Spree-Gebiet und Gubener Waldland",
+     "remarks": [
+      "ISOL DZ",
+      "ISOL DZRA",
+      "ISOL DZRA"
+     ],
+     "remark": "ISOL DZ · ISOL DZRA · ISOL DZRA"
+    },
+    "20": {
+     "codes": [
+      "M2",
+      "M2",
+      "M2"
+     ],
+     "name": "Magdeburger Börde und Nördliches Harzvorland",
+     "remarks": [
+      "ISOL RADZ",
+      "ISOL DZRA",
+      ""
+     ],
+     "remark": "ISOL RADZ · ISOL DZRA"
     },
     "21": {
      "codes": [
@@ -481,16 +480,16 @@
      ],
      "name": "Harz",
      "remarks": [
-      "ISOL SNRA",
       "ISOL RADZ",
-      "ISOL RADZ"
+      "ISOL DZRA",
+      "ISOL FG"
      ],
-     "remark": "ISOL SNRA · ISOL RADZ · ISOL RADZ"
+     "remark": "ISOL RADZ · ISOL DZRA · ISOL FG"
     },
     "22": {
      "codes": [
-      "M5",
-      "D4",
+      "D1",
+      "D1",
       "D4"
      ],
      "name": "Leipziger Tieflandsbucht und Elbe-Elster-Niederung",
@@ -503,59 +502,59 @@
     },
     "23": {
      "codes": [
-      "X",
-      "X",
-      "X"
+      "M5",
+      "M5",
+      "M5"
      ],
      "name": "Niederlausitzer Heiden",
      "remarks": [
-      "ISOL RASN",
-      "ISOL RADZ",
-      "ISOL RADZ"
+      "ISOL DZ",
+      "ISOL DZRA",
+      "ISOL DZRA"
      ],
-     "remark": "ISOL RASN · ISOL RADZ · ISOL RADZ"
+     "remark": "ISOL DZ · ISOL DZRA · ISOL DZRA"
     },
     "24": {
      "codes": [
       "M2",
-      "D4",
-      "D4"
+      "M2",
+      "M2"
      ],
      "name": "Thüringer Becken",
      "remarks": [
       "ISOL RADZ",
       "ISOL RADZ",
-      "ISOL RADZ"
+      ""
      ],
-     "remark": "ISOL RADZ · ISOL RADZ · ISOL RADZ"
+     "remark": "ISOL RADZ · ISOL RADZ"
     },
     "25": {
      "codes": [
-      "M5",
-      "M7",
-      "M7"
+      "D1",
+      "D1",
+      "D1"
      ],
      "name": "Mittelsächsisches Hügelland",
      "remarks": [
-      "ISOL RASN",
       "ISOL RADZ",
-      "ISOL RADZ"
+      "ISOL RADZ",
+      "ISOL DZRA"
      ],
-     "remark": "ISOL RASN · ISOL RADZ · ISOL RADZ"
+     "remark": "ISOL RADZ · ISOL RADZ · ISOL DZRA"
     },
     "26": {
      "codes": [
-      "X",
       "M5",
-      "M8"
+      "M5",
+      "M5"
      ],
      "name": "Oberlausitz und Lausitzer Gebirge",
      "remarks": [
-      "ISOL RASN",
-      "ISOL RASN",
-      "ISOL RADZ"
+      "ISOL RADZ",
+      "ISOL DZRA",
+      "ISOL DZRA"
      ],
-     "remark": "ISOL RASN · ISOL RASN · ISOL RADZ"
+     "remark": "ISOL RADZ · ISOL DZRA · ISOL DZRA"
     },
     "27": {
      "codes": [
@@ -566,10 +565,10 @@
      "name": "Thüringer Wald",
      "remarks": [
       "ISOL RADZ",
-      "ISOL RADZ",
-      "ISOL RADZ"
+      "ISOL DZRA",
+      "ISOL FG"
      ],
-     "remark": "ISOL RADZ · ISOL RADZ · ISOL RADZ"
+     "remark": "ISOL RADZ · ISOL DZRA · ISOL FG"
     },
     "28": {
      "codes": [
@@ -579,22 +578,22 @@
      ],
      "name": "Erzgebirge",
      "remarks": [
-      "ISOL RASN",
-      "ISOL RASN",
+      "ISOL RADZ",
+      "ISOL RADZ",
       "ISOL RADZ"
      ],
-     "remark": "ISOL RASN · ISOL RASN · ISOL RADZ"
+     "remark": "ISOL RADZ · ISOL RADZ · ISOL RADZ"
     }
    },
-   "text": "GAFOR-Einstufung LBZ Berlin\n\nGAFOR Bereich LBZ Berlin 14.12.2026\n\nGebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC\n\n11  Mecklenburgisches Tiefland  D1 ISOL SN  X ISOL FZRA  X ISOL FZRA\n\n12  Vorpommern  C  C  C ISOL FZRA\n\n13  Westliche Mecklenburgische Seenplatte und Prignitz  X ISOL RADZ  X ISOL FZRA  X ISOL FZRA\n\n14  Östliche Mecklenburgische Seenplatte und Uckermark  D1  M5 ISOL FZRA  X ISOL FZRA\n\n15  Altmark  X ISOL RASN  X ISOL RADZ  X ISOL RADZ\n\n16  Fläming  X ISOL RASN  X ISOL RADZ  X ISOL RADZ\n\n17  Havelland  X ISOL RASN  X ISOL RASN  X ISOL RADZ\n\n18  Barnim und Oderbruch  O  M5  X ISOL SN\n\n19  Dahme-Spree-Gebiet und Gubener Waldland  X  X  X ISOL RADZ\n\n20  Magdeburger Börde und Nördliches Harzvorland  M5 ISOL RADZ  D4 ISOL RADZ  M7 ISOL RADZ\n\n21  Harz  X ISOL SNRA  X ISOL RADZ  X ISOL RADZ\n\n22  Leipziger Tieflandsbucht und Elbe-Elster-Niederung  M5 ISOL RADZ  D4 ISOL RADZ  D4 ISOL RADZ\n\n23  Niederlausitzer Heiden  X ISOL RASN  X ISOL RADZ  X ISOL RADZ\n\n24  Thüringer Becken  M2 ISOL RADZ  D4 ISOL RADZ  D4 ISOL RADZ\n\n25  Mittelsächsisches Hügelland  M5 ISOL RASN  M7 ISOL RADZ  M7 ISOL RADZ\n\n26  Oberlausitz und Lausitzer Gebirge  X ISOL RASN  M5 ISOL RASN  M8 ISOL RADZ\n\n27  Thüringer Wald  X ISOL RADZ  X ISOL RADZ  X ISOL RADZ\n\n28  Erzgebirge  X ISOL RASN  X ISOL RASN  X ISOL RADZ\n"
+   "text": "GAFOR-Einstufung LBZ Berlin\n\nGAFOR Bereich LBZ Berlin 15.12.2026\n\nGebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC\n\n11  Mecklenburgisches Tiefland  X ISOL DZ  X ISOL DZRA  X ISOL DZRA\n\n12  Vorpommern  X ISOL DZ  X ISOL DZRA  X ISOL DZRA\n\n13  Westliche Mecklenburgische Seenplatte und Prignitz  X ISOL DZ  X ISOL DZRA  X ISOL DZRA\n\n14  Östliche Mecklenburgische Seenplatte und Uckermark  X ISOL DZ  X ISOL DZRA  X ISOL DZRA\n\n15  Altmark  X ISOL RADZ  M5 ISOL DZRA  M5 ISOL DZRA\n\n16  Fläming  X ISOL RADZ  M5 ISOL RADZ  M5 ISOL RADZ\n\n17  Havelland  X ISOL DZ  X ISOL DZRA  M8 ISOL DZRA\n\n18  Barnim und Oderbruch  X ISOL DZ  X ISOL DZRA  X ISOL DZRA\n\n19  Dahme-Spree-Gebiet und Gubener Waldland  X ISOL DZ  X ISOL DZRA  M5 ISOL DZRA\n\n20  Magdeburger Börde und Nördliches Harzvorland  M2 ISOL RADZ  M2 ISOL DZRA  M2\n\n21  Harz  X ISOL RADZ  X ISOL DZRA  X ISOL FG\n\n22  Leipziger Tieflandsbucht und Elbe-Elster-Niederung  D1 ISOL RADZ  D1 ISOL RADZ  D4 ISOL RADZ\n\n23  Niederlausitzer Heiden  M5 ISOL DZ  M5 ISOL DZRA  M5 ISOL DZRA\n\n24  Thüringer Becken  M2 ISOL RADZ  M2 ISOL RADZ  M2\n\n25  Mittelsächsisches Hügelland  D1 ISOL RADZ  D1 ISOL RADZ  D1 ISOL DZRA\n\n26  Oberlausitz und Lausitzer Gebirge  M5 ISOL RADZ  M5 ISOL DZRA  M5 ISOL DZRA\n\n27  Thüringer Wald  X ISOL RADZ  X ISOL DZRA  X ISOL FG\n\n28  Erzgebirge  X ISOL RADZ  X ISOL RADZ  X ISOL RADZ\n"
   },
   "EDZE": {
-   "title": "GAFOR Bereich RWZ Essen 14.12.2026",
+   "title": "GAFOR Bereich RWZ Essen 15.12.2026",
    "bereich": "RWZ Essen",
    "office": "EDZE",
    "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/luftsportberichte/fbeu40_node.html",
-   "issued": "2026-12-14T12:00:00.000Z",
-   "fetched": "2026-12-14T14:38:38.773Z",
+   "issued": "2026-12-15T12:00:00.000Z",
+   "fetched": "2026-12-15T11:44:10.593Z",
    "periods": [
     "12-14",
     "14-16",
@@ -603,27 +602,27 @@
    "areas": {
     "31": [
      "D1",
-     "M2",
-     "M5"
+     "O",
+     "O"
     ],
     "32": [
+     "X",
      "M2",
-     "M2",
-     "X"
-    ],
-    "33": [
-     "D4",
-     "M5",
-     "M5"
-    ],
-    "34": [
-     "O",
-     "D1",
      "D1"
     ],
-    "35": [
-     "M5",
+    "33": [
      "X",
+     "M2",
+     "D1"
+    ],
+    "34": [
+     "D1",
+     "O",
+     "O"
+    ],
+    "35": [
+     "X",
+     "M2",
      "X"
     ],
     "36": [
@@ -632,13 +631,13 @@
      "X"
     ],
     "37": [
-     "X",
-     "X",
-     "X"
+     "M2",
+     "M2",
+     "M2"
     ],
     "38": [
-     "O",
-     "O",
+     "D1",
+     "D1",
      "D1"
     ],
     "39": [
@@ -651,72 +650,70 @@
     "31": {
      "codes": [
       "D1",
-      "M2",
-      "M5"
+      "O",
+      "O"
      ],
      "name": "Niederrheinisches Tiefland",
      "remarks": [
-      "ISOL RA",
-      "ISOL RA",
-      "ISOL RA"
-     ],
-     "remark": "ISOL RA · ISOL RA · ISOL RA"
+      "",
+      "",
+      ""
+     ]
     },
     "32": {
      "codes": [
+      "X",
       "M2",
-      "M2",
-      "X"
+      "D1"
      ],
      "name": "Münsterland",
      "remarks": [
-      "ISOL RA",
-      "ISOL RA",
-      "ISOL RA"
+      "ISOL DZ",
+      "",
+      ""
      ],
-     "remark": "ISOL RA · ISOL RA · ISOL RA"
+     "remark": "ISOL DZ"
     },
     "33": {
      "codes": [
-      "D4",
-      "M5",
-      "M5"
+      "X",
+      "M2",
+      "D1"
      ],
      "name": "Ruhrgebiet und Ostwestfalen",
      "remarks": [
-      "ISOL RA",
-      "ISOL RA",
-      "ISOL RA"
+      "ISOL DZ",
+      "",
+      ""
      ],
-     "remark": "ISOL RA · ISOL RA · ISOL RA"
+     "remark": "ISOL DZ"
     },
     "34": {
      "codes": [
-      "O",
       "D1",
-      "D1"
+      "O",
+      "O"
      ],
      "name": "Niederrheinische Bucht",
      "remarks": [
-      "ISOL RA",
-      "ISOL RA",
-      "ISOL RA"
-     ],
-     "remark": "ISOL RA · ISOL RA · ISOL RA"
+      "",
+      "",
+      ""
+     ]
     },
     "35": {
      "codes": [
-      "M5",
       "X",
+      "M2",
       "X"
      ],
      "name": "Bergisches Land",
      "remarks": [
-      "ISOL RA",
-      "ISOL RA",
-      "ISOL RA"
+      "ISOL DZ",
+      "",
+      ""
      ],
-     "remark": "ISOL RA · ISOL RA · ISOL RA"
+     "remark": "ISOL DZ"
     },
     "36": {
      "codes": [
@@ -726,39 +723,37 @@
      ],
      "name": "Sauerland",
      "remarks": [
-      "ISOL RA",
-      "ISOL RA",
-      "ISOL RA"
+      "ISOL DZ",
+      "",
+      ""
      ],
-     "remark": "ISOL RA · ISOL RA · ISOL RA"
+     "remark": "ISOL DZ"
     },
     "37": {
      "codes": [
-      "X",
-      "X",
-      "X"
+      "M2",
+      "M2",
+      "M2"
      ],
      "name": "Eifel",
      "remarks": [
-      "ISOL RA",
-      "ISOL RA",
-      "ISOL RA"
-     ],
-     "remark": "ISOL RA · ISOL RA · ISOL RA"
+      "",
+      "",
+      ""
+     ]
     },
     "38": {
      "codes": [
-      "O",
-      "O",
+      "D1",
+      "D1",
       "D1"
      ],
      "name": "Neuwieder Becken",
      "remarks": [
       "",
-      "ISOL RA",
-      "ISOL RA"
-     ],
-     "remark": "ISOL RA · ISOL RA"
+      "",
+      ""
+     ]
     },
     "39": {
      "codes": [
@@ -768,22 +763,21 @@
      ],
      "name": "Westerwald",
      "remarks": [
-      "ISOL RA",
-      "ISOL RA",
-      "ISOL RA"
-     ],
-     "remark": "ISOL RA · ISOL RA · ISOL RA"
+      "",
+      "",
+      ""
+     ]
     }
    },
-   "text": "GAFOR-Einstufung RWZ Essen\n\nGAFOR Bereich RWZ Essen 14.12.2026\n\nGebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC\n\n31  Niederrheinisches Tiefland  D1 ISOL RA  M2 ISOL RA  M5 ISOL RA\n\n32  Münsterland  M2 ISOL RA  M2 ISOL RA  X ISOL RA\n\n33  Ruhrgebiet und Ostwestfalen  D4 ISOL RA  M5 ISOL RA  M5 ISOL RA\n\n34  Niederrheinische Bucht  O ISOL RA  D1 ISOL RA  D1 ISOL RA\n\n35  Bergisches Land  M5 ISOL RA  X ISOL RA  X ISOL RA\n\n36  Sauerland  X ISOL RA  X ISOL RA  X ISOL RA\n\n37  Eifel  X ISOL RA  X ISOL RA  X ISOL RA\n\n38  Neuwieder Becken  O  O ISOL RA  D1 ISOL RA\n\n39  Westerwald  X ISOL RA  X ISOL RA  X ISOL RA\n"
+   "text": "GAFOR-Einstufung RWZ Essen\n\nGAFOR Bereich RWZ Essen 15.12.2026\n\nGebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC\n\n31  Niederrheinisches Tiefland  D1  O  O\n\n32  Münsterland  X ISOL DZ  M2  D1\n\n33  Ruhrgebiet und Ostwestfalen  X ISOL DZ  M2  D1\n\n34  Niederrheinische Bucht  D1  O  O\n\n35  Bergisches Land  X ISOL DZ  M2  X\n\n36  Sauerland  X ISOL DZ  X  X\n\n37  Eifel  M2  M2  M2\n\n38  Neuwieder Becken  D1  D1  D1\n\n39  Westerwald  X  X  X\n"
   },
   "EDZF": {
-   "title": "GAFOR Bereich FWZ Frankfurt 14.12.2026",
+   "title": "GAFOR Bereich FWZ Frankfurt 15.12.2026",
    "bereich": "FWZ Frankfurt",
    "office": "EDZF",
    "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/luftsportberichte/fbeu40_node.html",
-   "issued": "2026-12-14T12:00:00.000Z",
-   "fetched": "2026-12-14T14:38:38.773Z",
+   "issued": "2026-12-15T12:00:00.000Z",
+   "fetched": "2026-12-15T11:44:10.593Z",
    "periods": [
     "12-14",
     "14-16",
@@ -791,22 +785,22 @@
    ],
    "areas": {
     "41": [
-     "X",
+     "M2",
      "M2",
      "M2"
     ],
     "42": [
-     "X",
+     "M2",
      "M2",
      "M2"
     ],
     "43": [
-     "D1",
      "M2",
-     "M2"
+     "M2",
+     "X"
     ],
     "44": [
-     "X",
+     "M2",
      "M2",
      "M2"
     ],
@@ -816,7 +810,7 @@
      "O"
     ],
     "46": [
-     "X",
+     "M2",
      "M2",
      "M2"
     ],
@@ -826,87 +820,85 @@
      "X"
     ],
     "50": [
-     "O",
-     "O",
-     "O"
+     "C",
+     "C",
+     "C"
     ],
     "51": [
      "O",
+     "C",
+     "C"
+    ],
+    "52": [
+     "D1",
      "O",
      "O"
     ],
-    "52": [
-     "M2",
-     "D1",
-     "D1"
-    ],
     "53": [
-     "M2",
      "D1",
-     "D1"
+     "O",
+     "O"
     ],
     "61": [
-     "X",
-     "X",
-     "X"
+     "C",
+     "C",
+     "C"
     ]
    },
    "details": {
     "41": {
      "codes": [
-      "X",
+      "M2",
       "M2",
       "M2"
      ],
      "name": "Hunsrück",
      "remarks": [
       "",
-      "ISOL DZRA",
-      "ISOL DZRA"
-     ],
-     "remark": "ISOL DZRA · ISOL DZRA"
+      "",
+      ""
+     ]
     },
     "42": {
      "codes": [
-      "X",
+      "M2",
       "M2",
       "M2"
      ],
      "name": "Taunus",
      "remarks": [
-      "ISOL DZRA",
-      "ISOL DZRA",
-      "ISOL DZRA"
-     ],
-     "remark": "ISOL DZRA · ISOL DZRA · ISOL DZRA"
+      "",
+      "",
+      ""
+     ]
     },
     "43": {
      "codes": [
-      "D1",
       "M2",
-      "M2"
+      "M2",
+      "X"
      ],
      "name": "Nordhessisches Bergland und Vogelsberg",
      "remarks": [
-      "ISOL RA",
-      "ISOL RA",
-      "ISOL DZRA"
+      "",
+      "",
+      "ISOL FG"
      ],
-     "remark": "ISOL RA · ISOL RA · ISOL DZRA"
+     "remark": "ISOL FG"
     },
     "44": {
      "codes": [
-      "X",
+      "M2",
       "M2",
       "M2"
      ],
      "name": "Rheinpfalz und Saarland",
      "remarks": [
       "",
-      "ISOL DZRA",
-      "ISOL DZRA"
+      "",
+      "ISOL FG"
      ],
-     "remark": "ISOL DZRA · ISOL DZRA"
+     "remark": "ISOL FG"
     },
     "45": {
      "codes": [
@@ -916,25 +908,23 @@
      ],
      "name": "Rhein-Main-Gebiet und Wetterau",
      "remarks": [
-      "ISOL DZRA",
-      "ISOL DZRA",
-      "ISOL DZRA"
-     ],
-     "remark": "ISOL DZRA · ISOL DZRA · ISOL DZRA"
+      "",
+      "",
+      ""
+     ]
     },
     "46": {
      "codes": [
-      "X",
+      "M2",
       "M2",
       "M2"
      ],
      "name": "Odenwald und Spessart",
      "remarks": [
-      "ISOL RA",
-      "ISOL RA",
-      "ISOL DZRA"
-     ],
-     "remark": "ISOL RA · ISOL RA · ISOL DZRA"
+      "",
+      "",
+      ""
+     ]
     },
     "47": {
      "codes": [
@@ -944,92 +934,87 @@
      ],
      "name": "Rhön",
      "remarks": [
-      "ISOL RA",
-      "ISOL RA",
-      "ISOL DZRA"
-     ],
-     "remark": "ISOL RA · ISOL RA · ISOL DZRA"
+      "",
+      "",
+      ""
+     ]
     },
     "50": {
      "codes": [
-      "O",
-      "O",
-      "O"
+      "C",
+      "C",
+      "C"
      ],
      "name": "Südlicher Oberrheingraben",
      "remarks": [
       "",
       "",
-      "ISOL DZRA"
-     ],
-     "remark": "ISOL DZRA"
+      ""
+     ]
     },
     "51": {
      "codes": [
       "O",
-      "O",
-      "O"
+      "C",
+      "C"
      ],
      "name": "Mittlerer Oberrheingraben",
      "remarks": [
       "",
       "",
-      "ISOL DZRA"
-     ],
-     "remark": "ISOL DZRA"
+      ""
+     ]
     },
     "52": {
      "codes": [
-      "M2",
       "D1",
-      "D1"
+      "O",
+      "O"
      ],
      "name": "Kraichgau",
      "remarks": [
-      "ISOL DZRA",
-      "ISOL DZRA",
-      "ISOL DZRA"
-     ],
-     "remark": "ISOL DZRA · ISOL DZRA · ISOL DZRA"
+      "",
+      "",
+      ""
+     ]
     },
     "53": {
      "codes": [
-      "M2",
       "D1",
-      "D1"
+      "O",
+      "O"
      ],
      "name": "Oberer und mittlerer Neckarraum",
      "remarks": [
-      "ISOL DZRA",
-      "ISOL DZRA",
-      "ISOL DZRA"
-     ],
-     "remark": "ISOL DZRA · ISOL DZRA · ISOL DZRA"
+      "",
+      "",
+      ""
+     ]
     },
     "61": {
      "codes": [
-      "X",
-      "X",
-      "X"
+      "C",
+      "C",
+      "C"
      ],
      "name": "Schwarzwald",
      "remarks": [
-      "ISOL DZRA",
       "",
-      "ISOL DZRA"
+      "",
+      "ISOL FG"
      ],
-     "remark": "ISOL DZRA · ISOL DZRA"
+     "remark": "ISOL FG"
     }
    },
-   "text": "GAFOR-Einstufung FWZ Frankfurt\n\nGAFOR Bereich FWZ Frankfurt 14.12.2026\n\nGebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC\n\n41  Hunsrück  X  M2 ISOL DZRA  M2 ISOL DZRA\n\n42  Taunus  X ISOL DZRA  M2 ISOL DZRA  M2 ISOL DZRA\n\n43  Nordhessisches Bergland und Vogelsberg  D1 ISOL RA  M2 ISOL RA  M2 ISOL DZRA\n\n44  Rheinpfalz und Saarland  X  M2 ISOL DZRA  M2 ISOL DZRA\n\n45  Rhein-Main-Gebiet und Wetterau  O ISOL DZRA  O ISOL DZRA  O ISOL DZRA\n\n46  Odenwald und Spessart  X ISOL RA  M2 ISOL RA  M2 ISOL DZRA\n\n47  Rhön  X ISOL RA  X ISOL RA  X ISOL DZRA\n\n50  Südlicher Oberrheingraben  O  O  O ISOL DZRA\n\n51  Mittlerer Oberrheingraben  O  O  O ISOL DZRA\n\n52  Kraichgau  M2 ISOL DZRA  D1 ISOL DZRA  D1 ISOL DZRA\n\n53  Oberer und mittlerer Neckarraum  M2 ISOL DZRA  D1 ISOL DZRA  D1 ISOL DZRA\n\n61  Schwarzwald  X ISOL DZRA  X  X ISOL DZRA\n"
+   "text": "GAFOR-Einstufung FWZ Frankfurt\n\nGAFOR Bereich FWZ Frankfurt 15.12.2026\n\nGebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC\n\n41  Hunsrück  M2  M2  M2\n\n42  Taunus  M2  M2  M2\n\n43  Nordhessisches Bergland und Vogelsberg  M2  M2  X ISOL FG\n\n44  Rheinpfalz und Saarland  M2  M2  M2 ISOL FG\n\n45  Rhein-Main-Gebiet und Wetterau  O  O  O\n\n46  Odenwald und Spessart  M2  M2  M2\n\n47  Rhön  X  X  X\n\n50  Südlicher Oberrheingraben  C  C  C\n\n51  Mittlerer Oberrheingraben  O  C  C\n\n52  Kraichgau  D1  O  O\n\n53  Oberer und mittlerer Neckarraum  D1  O  O\n\n61  Schwarzwald  C  C  C ISOL FG\n"
   },
   "EDZM": {
-   "title": "GAFOR Bereich LBZ Muenchen 14.12.2026",
+   "title": "GAFOR Bereich LBZ Muenchen 15.12.2026",
    "bereich": "LBZ Muenchen",
    "office": "EDZM",
    "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/luftsportberichte/fbeu40_node.html",
-   "issued": "2026-12-14T12:00:00.000Z",
-   "fetched": "2026-12-14T14:38:38.774Z",
+   "issued": "2026-12-15T12:00:00.000Z",
+   "fetched": "2026-12-15T11:44:10.593Z",
    "periods": [
     "12-14",
     "14-16",
@@ -1037,19 +1022,19 @@
    ],
    "areas": {
     "54": [
-     "X",
-     "X",
-     "X"
+     "D1",
+     "D1",
+     "D1"
     ],
     "55": [
-     "X",
-     "X",
-     "X"
+     "D1",
+     "D1",
+     "D1"
     ],
     "56": [
-     "M2",
-     "X",
-     "X"
+     "D1",
+     "D1",
+     "D1"
     ],
     "57": [
      "X",
@@ -1062,14 +1047,14 @@
      "X"
     ],
     "62": [
-     "X",
-     "X",
-     "M2"
+     "C",
+     "C",
+     "O"
     ],
     "63": [
-     "X",
-     "X",
-     "X"
+     "M2",
+     "D1",
+     "D1"
     ],
     "64": [
      "X",
@@ -1077,29 +1062,29 @@
      "X"
     ],
     "71": [
+     "C",
+     "C",
+     "O"
+    ],
+    "72": [
+     "C",
+     "C",
+     "O"
+    ],
+    "73": [
      "O",
      "O",
      "O"
     ],
-    "72": [
-     "O",
-     "M5",
-     "M5"
-    ],
-    "73": [
-     "D1",
-     "D1",
-     "M5"
-    ],
     "74": [
-     "D1",
-     "M2",
-     "M2"
+     "O",
+     "O",
+     "O"
     ],
     "75": [
-     "M2",
-     "M2",
-     "M2"
+     "D1",
+     "D1",
+     "M8"
     ],
     "76": [
      "X",
@@ -1107,68 +1092,65 @@
      "X"
     ],
     "81": [
-     "X",
-     "X",
-     "D1"
+     "C",
+     "C",
+     "C"
     ],
     "82": [
-     "M2",
-     "M2",
-     "M5"
+     "C",
+     "C",
+     "C"
     ],
     "83": [
-     "X",
-     "X",
-     "X"
+     "C",
+     "C",
+     "C"
     ],
     "84": [
-     "X",
-     "X",
-     "X"
+     "O",
+     "O",
+     "O"
     ]
    },
    "details": {
     "54": {
      "codes": [
-      "X",
-      "X",
-      "X"
+      "D1",
+      "D1",
+      "D1"
      ],
      "name": "Mainfranken und Nördliches Unterfranken",
      "remarks": [
-      "FRQ RADZ",
-      "OCNL RADZ",
-      "OCNL RADZ"
-     ],
-     "remark": "FRQ RADZ · OCNL RADZ · OCNL RADZ"
+      "",
+      "",
+      ""
+     ]
     },
     "55": {
      "codes": [
-      "X",
-      "X",
-      "X"
+      "D1",
+      "D1",
+      "D1"
      ],
      "name": "Kocher-Jagst-Gebiet und Frankenhöhe",
      "remarks": [
-      "FRQ RADZ",
-      "ISOL RADZ",
-      "OCNL RADZ"
-     ],
-     "remark": "FRQ RADZ · ISOL RADZ · OCNL RADZ"
+      "",
+      "",
+      ""
+     ]
     },
     "56": {
      "codes": [
-      "M2",
-      "X",
-      "X"
+      "D1",
+      "D1",
+      "D1"
      ],
      "name": "Mittelfranken",
      "remarks": [
-      "FRQ RADZ",
-      "OCNL RADZ",
-      "OCNL RADZ"
-     ],
-     "remark": "FRQ RADZ · OCNL RADZ · OCNL RADZ"
+      "",
+      "",
+      ""
+     ]
     },
     "57": {
      "codes": [
@@ -1178,11 +1160,11 @@
      ],
      "name": "Oberfranken",
      "remarks": [
-      "FRQ RADZ",
-      "FRQ RADZ",
-      "FRQ RADZ"
+      "OCNL DZ",
+      "OCNL DZ",
+      "OCNL DZ"
      ],
-     "remark": "FRQ RADZ · FRQ RADZ · FRQ RADZ"
+     "remark": "OCNL DZ · OCNL DZ · OCNL DZ"
     },
     "58": {
      "codes": [
@@ -1192,39 +1174,38 @@
      ],
      "name": "Frankenwald und Fichtelgebirge",
      "remarks": [
-      "FRQ RADZ",
-      "FRQ RADZ",
-      "FRQ RADZ"
+      "OCNL DZ",
+      "OCNL DZ",
+      "OCNL DZ"
      ],
-     "remark": "FRQ RADZ · FRQ RADZ · FRQ RADZ"
+     "remark": "OCNL DZ · OCNL DZ · OCNL DZ"
     },
     "62": {
      "codes": [
-      "X",
-      "X",
-      "M2"
+      "C",
+      "C",
+      "O"
      ],
      "name": "Schwäbische Alb",
      "remarks": [
-      "OCNL RADZ",
-      "OCNL RADZ",
-      "ISOL RA"
+      "",
+      "",
+      "ISOL FG"
      ],
-     "remark": "OCNL RADZ · OCNL RADZ · ISOL RA"
+     "remark": "ISOL FG"
     },
     "63": {
      "codes": [
-      "X",
-      "X",
-      "X"
+      "M2",
+      "D1",
+      "D1"
      ],
      "name": "Fränkische Alb",
      "remarks": [
-      "FRQ RADZ",
-      "FRQ RADZ",
-      "FRQ RADZ"
-     ],
-     "remark": "FRQ RADZ · FRQ RADZ · FRQ RADZ"
+      "",
+      "",
+      ""
+     ]
     },
     "64": {
      "codes": [
@@ -1234,81 +1215,81 @@
      ],
      "name": "Oberpfälzer Wald",
      "remarks": [
-      "OCNL SNRA",
-      "OCNL RADZ",
-      "FRQ RADZ"
+      "ISOL DZ",
+      "ISOL DZ",
+      ""
      ],
-     "remark": "OCNL SNRA · OCNL RADZ · FRQ RADZ"
+     "remark": "ISOL DZ · ISOL DZ"
     },
     "71": {
+     "codes": [
+      "C",
+      "C",
+      "O"
+     ],
+     "name": "Bodenseeraum",
+     "remarks": [
+      "",
+      "",
+      "ISOL FG"
+     ],
+     "remark": "ISOL FG"
+    },
+    "72": {
+     "codes": [
+      "C",
+      "C",
+      "O"
+     ],
+     "name": "Schwäbische Hochebene",
+     "remarks": [
+      "",
+      "",
+      "ISOL FG"
+     ],
+     "remark": "ISOL FG"
+    },
+    "73": {
      "codes": [
       "O",
       "O",
       "O"
      ],
-     "name": "Bodenseeraum",
-     "remarks": [
-      "ISOL RA",
-      "",
-      ""
-     ],
-     "remark": "ISOL RA"
-    },
-    "72": {
-     "codes": [
-      "O",
-      "M5",
-      "M5"
-     ],
-     "name": "Schwäbische Hochebene",
-     "remarks": [
-      "FRQ RADZ",
-      "FRQ RADZ",
-      "OCNL RADZ"
-     ],
-     "remark": "FRQ RADZ · FRQ RADZ · OCNL RADZ"
-    },
-    "73": {
-     "codes": [
-      "D1",
-      "D1",
-      "M5"
-     ],
      "name": "Westliche Donauniederung",
      "remarks": [
-      "OCNL RADZ",
-      "OCNL RADZ",
-      "FRQ RADZ"
+      "",
+      "",
+      "ISOL FG"
      ],
-     "remark": "OCNL RADZ · OCNL RADZ · FRQ RADZ"
+     "remark": "ISOL FG"
     },
     "74": {
      "codes": [
-      "D1",
-      "M2",
-      "M2"
+      "O",
+      "O",
+      "O"
      ],
      "name": "Südbayerisches Hügelland",
      "remarks": [
-      "FRQ RADZ",
-      "FRQ RADZ",
-      "FRQ RADZ"
+      "",
+      "",
+      "ISOL FG"
      ],
-     "remark": "FRQ RADZ · FRQ RADZ · FRQ RADZ"
+     "remark": "ISOL FG"
     },
     "75": {
      "codes": [
-      "M2",
-      "M2",
-      "M2"
+      "D1",
+      "D1",
+      "M8"
      ],
      "name": "Östliche Donau- und Naabniederung",
      "remarks": [
-      "FRQ RADZ",
-      "OCNL RADZ",
-      "FRQ RADZ"
+      "",
+      "",
+      "ISOL FG"
      ],
-     "remark": "FRQ RADZ · OCNL RADZ · FRQ RADZ"
+     "remark": "ISOL FG"
     },
     "76": {
      "codes": [
@@ -1318,81 +1299,79 @@
      ],
      "name": "Bayerischer Wald",
      "remarks": [
-      "FRQ SN",
-      "OCNL SN",
-      "OCNL SNRA"
+      "ISOL DZ",
+      "ISOL DZ",
+      "ISOL DZ"
      ],
-     "remark": "FRQ SN · OCNL SN · OCNL SNRA"
+     "remark": "ISOL DZ · ISOL DZ · ISOL DZ"
     },
     "81": {
      "codes": [
-      "X",
-      "X",
-      "D1"
+      "C",
+      "C",
+      "C"
      ],
      "name": "Westliches Alpenvorland",
      "remarks": [
-      "FRQ RADZ",
-      "FRQ RADZ",
-      "ISOL RA"
+      "",
+      "",
+      "ISOL FG"
      ],
-     "remark": "FRQ RADZ · FRQ RADZ · ISOL RA"
+     "remark": "ISOL FG"
     },
     "82": {
      "codes": [
-      "M2",
-      "M2",
-      "M5"
+      "C",
+      "C",
+      "C"
      ],
      "name": "Östliches Alpenvorland",
      "remarks": [
-      "FRQ RADZ",
-      "FRQ RADZ",
-      "ISOL RA"
+      "",
+      "",
+      "ISOL FG"
      ],
-     "remark": "FRQ RADZ · FRQ RADZ · ISOL RA"
+     "remark": "ISOL FG"
     },
     "83": {
      "codes": [
-      "X",
-      "X",
-      "X"
+      "C",
+      "C",
+      "C"
      ],
      "name": "Allgäuer Alpen",
      "remarks": [
-      "FRQ SN",
-      "FRQ SN",
-      "OCNL SN"
-     ],
-     "remark": "FRQ SN · FRQ SN · OCNL SN"
+      "",
+      "",
+      ""
+     ]
     },
     "84": {
      "codes": [
-      "X",
-      "X",
-      "X"
+      "O",
+      "O",
+      "O"
      ],
      "name": "Östliche Bayerische Alpen",
      "remarks": [
-      "FRQ SN",
-      "FRQ SN",
-      "FRQ SN"
-     ],
-     "remark": "FRQ SN · FRQ SN · FRQ SN"
+      "",
+      "",
+      ""
+     ]
     }
    },
-   "text": "GAFOR-Einstufung LBZ Muenchen\n\nGAFOR Bereich LBZ Muenchen 14.12.2026\n\nGebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC\n\n54  Mainfranken und Nördliches Unterfranken  X FRQ RADZ  X OCNL RADZ  X OCNL RADZ\n\n55  Kocher-Jagst-Gebiet und Frankenhöhe  X FRQ RADZ  X ISOL RADZ  X OCNL RADZ\n\n56  Mittelfranken  M2 FRQ RADZ  X OCNL RADZ  X OCNL RADZ\n\n57  Oberfranken  X FRQ RADZ  X FRQ RADZ  X FRQ RADZ\n\n58  Frankenwald und Fichtelgebirge  X FRQ RADZ  X FRQ RADZ  X FRQ RADZ\n\n62  Schwäbische Alb  X OCNL RADZ  X OCNL RADZ  M2 ISOL RA\n\n63  Fränkische Alb  X FRQ RADZ  X FRQ RADZ  X FRQ RADZ\n\n64  Oberpfälzer Wald  X OCNL SNRA  X OCNL RADZ  X FRQ RADZ\n\n71  Bodenseeraum  O ISOL RA  O  O\n\n72  Schwäbische Hochebene  O FRQ RADZ  M5 FRQ RADZ  M5 OCNL RADZ\n\n73  Westliche Donauniederung  D1 OCNL RADZ  D1 OCNL RADZ  M5 FRQ RADZ\n\n74  Südbayerisches Hügelland  D1 FRQ RADZ  M2 FRQ RADZ  M2 FRQ RADZ\n\n75  Östliche Donau- und Naabniederung  M2 FRQ RADZ  M2 OCNL RADZ  M2 FRQ RADZ\n\n76  Bayerischer Wald  X FRQ SN  X OCNL SN  X OCNL SNRA\n\n81  Westliches Alpenvorland  X FRQ RADZ  X FRQ RADZ  D1 ISOL RA\n\n82  Östliches Alpenvorland  M2 FRQ RADZ  M2 FRQ RADZ  M5 ISOL RA\n\n83  Allgäuer Alpen  X FRQ SN  X FRQ SN  X OCNL SN\n\n84  Östliche Bayerische Alpen  X FRQ SN  X FRQ SN  X FRQ SN\n\nGAFOR Legende\n\nBitte beachten Sie unsere Nutzungsbedingungen für diese Produkte ...\n\n  Wichtig: Die auf dieser Internetseite bereitgestellten Flugwetterprodukte des DWD dürfen ausschließlich zur individuellen meteorologischen Flugvorbereitung genutzt werden. Die Weitergabe, die Weiterverarbeitung oder gar inhaltliche Änderung der Flugwetterinformationen sowie das Kopieren, Einbinden  oder Verlinken auf andere Internetserver ist nicht gestattet. Missbrauch und Verstöße gegen diese Regelung werden zur Anzeige gebracht!"
+   "text": "GAFOR-Einstufung LBZ Muenchen\n\nGAFOR Bereich LBZ Muenchen 15.12.2026\n\nGebiet  Name  12-14 UTC  14-16 UTC  16-18 UTC\n\n54  Mainfranken und Nördliches Unterfranken  D1  D1  D1\n\n55  Kocher-Jagst-Gebiet und Frankenhöhe  D1  D1  D1\n\n56  Mittelfranken  D1  D1  D1\n\n57  Oberfranken  X OCNL DZ  X OCNL DZ  X OCNL DZ\n\n58  Frankenwald und Fichtelgebirge  X OCNL DZ  X OCNL DZ  X OCNL DZ\n\n62  Schwäbische Alb  C  C  O ISOL FG\n\n63  Fränkische Alb  M2  D1  D1\n\n64  Oberpfälzer Wald  X ISOL DZ  X ISOL DZ  X\n\n71  Bodenseeraum  C  C  O ISOL FG\n\n72  Schwäbische Hochebene  C  C  O ISOL FG\n\n73  Westliche Donauniederung  O  O  O ISOL FG\n\n74  Südbayerisches Hügelland  O  O  O ISOL FG\n\n75  Östliche Donau- und Naabniederung  D1  D1  M8 ISOL FG\n\n76  Bayerischer Wald  X ISOL DZ  X ISOL DZ  X ISOL DZ\n\n81  Westliches Alpenvorland  C  C  C ISOL FG\n\n82  Östliches Alpenvorland  C  C  C ISOL FG\n\n83  Allgäuer Alpen  C  C  C\n\n84  Östliche Bayerische Alpen  O  O  O\n\nGAFOR Legende\n\nBitte beachten Sie unsere Nutzungsbedingungen für diese Produkte ...\n\n  Wichtig: Die auf dieser Internetseite bereitgestellten Flugwetterprodukte des DWD dürfen ausschließlich zur individuellen meteorologischen Flugvorbereitung genutzt werden. Die Weitergabe, die Weiterverarbeitung oder gar inhaltliche Änderung der Flugwetterinformationen sowie das Kopieren, Einbinden  oder Verlinken auf andere Internetserver ist nicht gestattet. Missbrauch und Verstöße gegen diese Regelung werden zur Anzeige gebracht!"
   }
  },
  "overview": {
   "EDZB": {
-   "bulletin": "FBEU40 EDZB 141200",
+   "bulletin": "FBEU40 EDZB 151200",
    "bereich": "Ost",
    "office": "EDZB",
    "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/luftsportberichte/fbeu40_edzb_node.html",
-   "issued": "2026-12-14T12:00:00.000Z",
-   "validFrom": "2026-12-14T12:00:00.000Z",
-   "validTo": "2026-12-15T09:00:00.000Z",
+   "issued": "2026-12-15T12:00:00.000Z",
+   "validFrom": "2026-12-15T12:00:00.000Z",
+   "validTo": "2026-12-16T09:00:00.000Z",
    "areas": [
     "11",
     "12",
@@ -1413,18 +1392,18 @@
     "27",
     "28"
    ],
-   "fetched": "2026-12-14T14:38:38.973Z",
-   "text": "Wetterlage und -entwicklung:\nEine Luftmassengrenze erstreckt sich knapp südwestlich der Elbe. Sie\ntrennt feucht-kalte Luft im Nordosten von deutlich milderer Luft im\nSüdwesten. Mit Aufzug einer Warmfront von Westen kommt die\nLuftmassengrenze allmählich Richtung Nordosten voran und zieht am\nDienstag nach Polen, ehe sich von Westen schwacher Hochdruckeinfluss\ndurchsetzt.\n\nWettergeschehen:\nNordöstlich einer Linie Westmecklenburg - Oberlausitz SCT/BKN\nSC/AC/AS mit Basis in 3000-5000 FT AMSL und Tops bis FL200. In\nBrandenburg und der Oberlausitz darunter SCT/BKN ST in 100-600 FT\nAGL, entlang dieser Linie geringer Schneefall/Schneegriesel.\n\nSüdwestlich der Linie mehrschichtige BKN/OVC ST/SC/AS/CS bis\nhochreichend kompakte Schichtbewölkung mit Untergrenzen in 300-800 FT\nAGL, in Thüringen BKN/OVC ST/SC/AS/CS in 1500-3000 FT AMSL, Tops\noberhalb von FL245 und leichter bis mäßiger Regen, Kammlagen der\nMittelgebirge in Wolken.\n\nAllgemein wenig Wetteränderung, bis zum Abend auf etwa eine Linie\nDarß - Eisenhüttenstadt verlagernd und bis Mitternacht auch den\näußersten Nordosten erreichend. Dabei weiterhin leichter bis mäßiger\nRegen/Sprühregen, am Nordostrand Schneeregen/Schnee, im\nÜbergangbereich vor allen in Vorpommern auch gefrierender\nRegen/Sprühregen.\n\nIn der 2. Nachthälfte zum Dienstag Abzug der Kaltluft nach Osten und\nnur noch Regen/Sprühregen, weiterhin im Nordosten mehrschichtige\nBKN/OVC ST/SC/AS/CS-Bewölkung mit Basis in 300-800 FT GAL, Tops\noberhalb von FL245. Von Südwesten abklingender Regen, Übergang zu\nSC-Bewölkung in 2500-5000 FT AMSL und darüber AC/AS-Bewölkung\noberhalb von FL080-120, Harz/Thüringer Wald von Südwesten angestaut,\nbis zum Dienstagvormittag auch über Sachsen-Anhalt und Westsachsen\nausdehnend, dann über Thüringen unter schwachem Hochdruckeinfluss\nbereits Anhebung der Wolken auf SCT SC bei 2500 bis 4000 FT AMSL.\n\nSichtweite:\naußerhalb der Niederschläge 10-30 km, im Regen (je nach Intensität)\n4-8 km, im Sprühregen/Schneeregen auf 2-6 und bei Schneefall auf 1-4\nreduziert, bei stärkerem Schneefall Rückgang auf <1 km.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 11 - 19:\nAMSL  |  15 UTC  |  06 UTC  |\n 500FT | 170/05KT M01C | 250/15KT  06C |\n1000FT | 210/10KT M01C | 270/25KT  07C |\n1500FT | 260/05KT M00C | 280/30KT  06C |\n2000FT | 270/05KT M00C | 290/30KT  06C |\n3000FT | 300/15KT M00C | 310/25KT  06C |\n5000FT | 300/15KT M03C | 310/30KT  05C |\nFL100  | 330/30KT M09C | 320/35KT M02C |\n\nGAFOR-Gebiete 20 - 28:\nAMSL  |  15 UTC  |  06 UTC  |\n1000FT | 270/10KT  05C | 250/20KT  07C |\n1500FT | 290/15KT  05C | 260/25KT  06C |\n2000FT | 300/15KT  04C | 270/30KT  05C |\n3000FT | 300/15KT  00C | 300/30KT  05C |\n5000FT | 310/25KT M02C | 310/30KT  06C |\nFL100  | 330/30KT M09C | 320/45KT M03C |\n\nTurbulenz:\nNicht signifikant.\n\nVereisung:\nMäßig, vereinzelt stark in der kompakten Schichtbewölkung oberhalb\nder Nullgradgrenze bis FL200, bei gefrierendem Regen/Sprühregen\nstark.\n\nNullgradgrenze:\nZwischen SFC im Nordosten und 3000-4000 FT AMSL im Südwesten, in der\nNacht zum Dienstag von Westen auf FL090 anhebend. Am Dienstag überall\nFL090-100.\n\nInversionen:\nAm Dienstag über Thüringen bei 3000-4500 FT AMSL, sonst nicht\nsignifikant.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nBerlin  14.52 | 15.33  | 06.26 | 07.09\nLeipzig  15.02 | 15.42  | 06.29 | 07.09\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nLuftfahrtberatungszentrale Berlin/SB",
-   "fullText": "861\nFBEU40 EDZB 141200\nDeutscher Wetterdienst\nFlugwetterübersicht Bereich Ost\ngültig vom 14.12.2026, 12.00 UTC bis 15.12.2026, 09.00 UTC\n\nVorhersagebereich: GAFOR-Gebiete 11 bis 28\n\nWetterlage und -entwicklung:\nEine Luftmassengrenze erstreckt sich knapp südwestlich der Elbe. Sie\ntrennt feucht-kalte Luft im Nordosten von deutlich milderer Luft im\nSüdwesten. Mit Aufzug einer Warmfront von Westen kommt die\nLuftmassengrenze allmählich Richtung Nordosten voran und zieht am\nDienstag nach Polen, ehe sich von Westen schwacher Hochdruckeinfluss\ndurchsetzt.\n\nWettergeschehen:\nNordöstlich einer Linie Westmecklenburg - Oberlausitz SCT/BKN\nSC/AC/AS mit Basis in 3000-5000 FT AMSL und Tops bis FL200. In\nBrandenburg und der Oberlausitz darunter SCT/BKN ST in 100-600 FT\nAGL, entlang dieser Linie geringer Schneefall/Schneegriesel.\n\nSüdwestlich der Linie mehrschichtige BKN/OVC ST/SC/AS/CS bis\nhochreichend kompakte Schichtbewölkung mit Untergrenzen in 300-800 FT\nAGL, in Thüringen BKN/OVC ST/SC/AS/CS in 1500-3000 FT AMSL, Tops\noberhalb von FL245 und leichter bis mäßiger Regen, Kammlagen der\nMittelgebirge in Wolken.\n\nAllgemein wenig Wetteränderung, bis zum Abend auf etwa eine Linie\nDarß - Eisenhüttenstadt verlagernd und bis Mitternacht auch den\näußersten Nordosten erreichend. Dabei weiterhin leichter bis mäßiger\nRegen/Sprühregen, am Nordostrand Schneeregen/Schnee, im\nÜbergangbereich vor allen in Vorpommern auch gefrierender\nRegen/Sprühregen.\n\nIn der 2. Nachthälfte zum Dienstag Abzug der Kaltluft nach Osten und\nnur noch Regen/Sprühregen, weiterhin im Nordosten mehrschichtige\nBKN/OVC ST/SC/AS/CS-Bewölkung mit Basis in 300-800 FT GAL, Tops\noberhalb von FL245. Von Südwesten abklingender Regen, Übergang zu\nSC-Bewölkung in 2500-5000 FT AMSL und darüber AC/AS-Bewölkung\noberhalb von FL080-120, Harz/Thüringer Wald von Südwesten angestaut,\nbis zum Dienstagvormittag auch über Sachsen-Anhalt und Westsachsen\nausdehnend, dann über Thüringen unter schwachem Hochdruckeinfluss\nbereits Anhebung der Wolken auf SCT SC bei 2500 bis 4000 FT AMSL.\n\nSichtweite:\naußerhalb der Niederschläge 10-30 km, im Regen (je nach Intensität)\n4-8 km, im Sprühregen/Schneeregen auf 2-6 und bei Schneefall auf 1-4\nreduziert, bei stärkerem Schneefall Rückgang auf <1 km.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 11 - 19:\nAMSL  |  15 UTC  |  06 UTC  |\n 500FT | 170/05KT M01C | 250/15KT  06C |\n1000FT | 210/10KT M01C | 270/25KT  07C |\n1500FT | 260/05KT M00C | 280/30KT  06C |\n2000FT | 270/05KT M00C | 290/30KT  06C |\n3000FT | 300/15KT M00C | 310/25KT  06C |\n5000FT | 300/15KT M03C | 310/30KT  05C |\nFL100  | 330/30KT M09C | 320/35KT M02C |\n\nGAFOR-Gebiete 20 - 28:\nAMSL  |  15 UTC  |  06 UTC  |\n1000FT | 270/10KT  05C | 250/20KT  07C |\n1500FT | 290/15KT  05C | 260/25KT  06C |\n2000FT | 300/15KT  04C | 270/30KT  05C |\n3000FT | 300/15KT  00C | 300/30KT  05C |\n5000FT | 310/25KT M02C | 310/30KT  06C |\nFL100  | 330/30KT M09C | 320/45KT M03C |\n\nTurbulenz:\nNicht signifikant.\n\nVereisung:\nMäßig, vereinzelt stark in der kompakten Schichtbewölkung oberhalb\nder Nullgradgrenze bis FL200, bei gefrierendem Regen/Sprühregen\nstark.\n\nNullgradgrenze:\nZwischen SFC im Nordosten und 3000-4000 FT AMSL im Südwesten, in der\nNacht zum Dienstag von Westen auf FL090 anhebend. Am Dienstag überall\nFL090-100.\n\nInversionen:\nAm Dienstag über Thüringen bei 3000-4500 FT AMSL, sonst nicht\nsignifikant.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nBerlin  14.52 | 15.33  | 06.26 | 07.09\nLeipzig  15.02 | 15.42  | 06.29 | 07.09\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nLuftfahrtberatungszentrale Berlin/SB"
+   "fetched": "2026-12-15T11:44:10.853Z",
+   "text": "Wetterlage und -entwicklung:\nRückseitig der Warmfront eines Tiefs über Island gerät die Region\nlangsam unter Hochdruckeinfluss in einem breiten mit feuchter\nMeeresluft angefüllten Warmsektor.\n\nWettergeschehen:\nVerbreitet herrscht eine geschlossene Wolkendecke OVC SC/AS. Die\nUntergrenze ist von Nord nach Süd geneigt, wobei die tiefsten\nCeilings im Norden mit 100 bis 500 FT AMSL anzutreffen sind. Das\nbetrifft ganz Mecklenburg-Vorpommern und den Nordteil Brandenburgs.\nIn der Altmark, in der Mitte Brandenburgs und in Berlin liegt die\nCeiling in 500 bis 1500 FT AMSL und südlich davon in 1500 bis 2500 FT\nAMSL. Dadurch ist der Fläming mit 200 bis 500 FT AGL fast in Wolken.\nIn den Mittelgebirgen sind die Kammlagen komplett in Wolken. Die\nObergrenzen liegen meist in etwa FL150 entlang der Elbe aber meist\nbei FL250. Verbreitet fällt leichter Regen oder Sprühregen.\n\nIm Nachmittagsverlauf ändert sich heute bei den Untergrenzen nicht\nviel, die Obergrenzen sinken in Thüringen auf FL050 bis FL080 ab.\nDieses Absinken setzt sich bis zum Abend in den meisten anderen\nGebieten ebenfalls durch. Nur in Vorpommern sinkt die Obergrenze erst\nin der Nacht ab. Darüber bleiben lockere Wolkenfelder zwischen etwa\nFL120 und FL280 bestehen.\n\nIm Lauf der 1. Nachthälfte lösen sich die tiefen Wolken in vielen\nGebieten langsam auf. Gegen Mitternacht gibt es nur noch in\nSüdthüringen, im Vogtland, im Harz, im Fläming und in Vorpommern\nBKN/OVC in 100 bis 800 FT AGL. Sonst finden sich FEW/SCT SC in 2000\nbis 3000 und Obergrenze in 4000 bis 5000 FT AMSL. Darunter können\nsich dort in der Nacht örtlich zusätzlich tiefe ST-Felder in 100 bis\n300 FT AGL bilden. An der Grenze zu Polen fällt meist noch leichter\nRegen oder Sprühregen.\n\nIn der 2. Nachthälfte dominieren SCT/BKN SC in 2000 bis 3000 und\nObergrenze in 3000 bis 5000 FT AMSL das Himmelsbild. Die Kammlagen\nder Mittelgebirge sind in Wolken und vor allem in Berlin und\nBrandenburg gibt es flache SCT/BKN ST-Felder zwischen 100 und 500 FT\nAGL.\n\nAm Morgen und Vormittag kommt in Mecklenburg und Brandenburg von\nWesten her wieder verbreitet BKN ST in 400 bis 1000 FT AMSL und\nObergrenze in 2000 FT AMSL und darüber SC-Felder zwischen 4000 FT\nAMSL und FL060 auf. Niederschlag wird daraus nicht erwartet. Ebenso\nbleibt es in allen anderen Regionen nach Abzug des Sprühregens nach\nPolen gegen Mitternacht niederschlagsfrei.\n\nSichtweite:\nAußerhalb der Niederschläge 10 bis 30 km, im Regen (je nach\nIntensität) 4 bis 8 km, im Sprühregen 2 bis 5 km.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 11 - 19:\nAMSL  |  15 UTC  |  06 UTC  |\n 500FT | 250/15KT  09C | 230/15KT  07C |\n1000FT | 260/25KT  09C | 240/25KT  06C |\n1500FT | 280/30KT  08C | 260/35KT  06C |\n2000FT | 290/30KT  08C | 260/35KT  06C |\n3000FT | 300/25KT  08C | 270/30KT  04C |\n5000FT | 300/20KT  06C | 270/30KT M00C |\nFL100  | 280/25KT M02C | 260/40KT M01C |\n\nGAFOR-Gebiete 20 - 28:\nAMSL  |  15 UTC  |  06 UTC  |\n1000FT | 250/20KT  09C | 220/15KT  07C |\n1500FT | 270/25KT  08C | 250/20KT  06C |\n2000FT | 270/30KT  08C | 260/25KT  05C |\n3000FT | 300/25KT  07C | 270/20KT  04C |\n5000FT | 300/25KT  06C | 270/20KT  04C |\nFL100  | 300/25KT M02C | 250/35KT M01C |\n\nTurbulenz:\nNicht signifikant.\n\nVereisung:\nMäßig in der kompakten Schichtbewölkung zwischen Nullgradgrenze und\nFL200.\n\nNullgradgrenze:\nZwischen FL090 im Norden und FL100 im Südwesten.\nAusgangs der Nacht im Norden zwischen FL050 und FL070 negative\nTemperaturen.\n\nInversionen:\nAb dem Abend bildet sich im Südwesten oberhalb von 3000 bis 5000 FT\nAMSL eine Absinkinversion.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nBerlin  14.52 | 15.33  | 06.28 | 07.10\nLeipzig  15.02 | 15.41  | 06.30 | 07.10\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nLuftfahrtberatungszentrale Berlin/Oe",
+   "fullText": "221\nFBEU40 EDZB 151200 COR\nDeutscher Wetterdienst\nFlugwetterübersicht Bereich Ost\ngültig vom 15.12.2026, 12.00 UTC bis 16.12.2026, 09.00 UTC\n\nVorhersagebereich: GAFOR-Gebiete 11 bis 28\n\nWetterlage und -entwicklung:\nRückseitig der Warmfront eines Tiefs über Island gerät die Region\nlangsam unter Hochdruckeinfluss in einem breiten mit feuchter\nMeeresluft angefüllten Warmsektor.\n\nWettergeschehen:\nVerbreitet herrscht eine geschlossene Wolkendecke OVC SC/AS. Die\nUntergrenze ist von Nord nach Süd geneigt, wobei die tiefsten\nCeilings im Norden mit 100 bis 500 FT AMSL anzutreffen sind. Das\nbetrifft ganz Mecklenburg-Vorpommern und den Nordteil Brandenburgs.\nIn der Altmark, in der Mitte Brandenburgs und in Berlin liegt die\nCeiling in 500 bis 1500 FT AMSL und südlich davon in 1500 bis 2500 FT\nAMSL. Dadurch ist der Fläming mit 200 bis 500 FT AGL fast in Wolken.\nIn den Mittelgebirgen sind die Kammlagen komplett in Wolken. Die\nObergrenzen liegen meist in etwa FL150 entlang der Elbe aber meist\nbei FL250. Verbreitet fällt leichter Regen oder Sprühregen.\n\nIm Nachmittagsverlauf ändert sich heute bei den Untergrenzen nicht\nviel, die Obergrenzen sinken in Thüringen auf FL050 bis FL080 ab.\nDieses Absinken setzt sich bis zum Abend in den meisten anderen\nGebieten ebenfalls durch. Nur in Vorpommern sinkt die Obergrenze erst\nin der Nacht ab. Darüber bleiben lockere Wolkenfelder zwischen etwa\nFL120 und FL280 bestehen.\n\nIm Lauf der 1. Nachthälfte lösen sich die tiefen Wolken in vielen\nGebieten langsam auf. Gegen Mitternacht gibt es nur noch in\nSüdthüringen, im Vogtland, im Harz, im Fläming und in Vorpommern\nBKN/OVC in 100 bis 800 FT AGL. Sonst finden sich FEW/SCT SC in 2000\nbis 3000 und Obergrenze in 4000 bis 5000 FT AMSL. Darunter können\nsich dort in der Nacht örtlich zusätzlich tiefe ST-Felder in 100 bis\n300 FT AGL bilden. An der Grenze zu Polen fällt meist noch leichter\nRegen oder Sprühregen.\n\nIn der 2. Nachthälfte dominieren SCT/BKN SC in 2000 bis 3000 und\nObergrenze in 3000 bis 5000 FT AMSL das Himmelsbild. Die Kammlagen\nder Mittelgebirge sind in Wolken und vor allem in Berlin und\nBrandenburg gibt es flache SCT/BKN ST-Felder zwischen 100 und 500 FT\nAGL.\n\nAm Morgen und Vormittag kommt in Mecklenburg und Brandenburg von\nWesten her wieder verbreitet BKN ST in 400 bis 1000 FT AMSL und\nObergrenze in 2000 FT AMSL und darüber SC-Felder zwischen 4000 FT\nAMSL und FL060 auf. Niederschlag wird daraus nicht erwartet. Ebenso\nbleibt es in allen anderen Regionen nach Abzug des Sprühregens nach\nPolen gegen Mitternacht niederschlagsfrei.\n\nSichtweite:\nAußerhalb der Niederschläge 10 bis 30 km, im Regen (je nach\nIntensität) 4 bis 8 km, im Sprühregen 2 bis 5 km.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 11 - 19:\nAMSL  |  15 UTC  |  06 UTC  |\n 500FT | 250/15KT  09C | 230/15KT  07C |\n1000FT | 260/25KT  09C | 240/25KT  06C |\n1500FT | 280/30KT  08C | 260/35KT  06C |\n2000FT | 290/30KT  08C | 260/35KT  06C |\n3000FT | 300/25KT  08C | 270/30KT  04C |\n5000FT | 300/20KT  06C | 270/30KT M00C |\nFL100  | 280/25KT M02C | 260/40KT M01C |\n\nGAFOR-Gebiete 20 - 28:\nAMSL  |  15 UTC  |  06 UTC  |\n1000FT | 250/20KT  09C | 220/15KT  07C |\n1500FT | 270/25KT  08C | 250/20KT  06C |\n2000FT | 270/30KT  08C | 260/25KT  05C |\n3000FT | 300/25KT  07C | 270/20KT  04C |\n5000FT | 300/25KT  06C | 270/20KT  04C |\nFL100  | 300/25KT M02C | 250/35KT M01C |\n\nTurbulenz:\nNicht signifikant.\n\nVereisung:\nMäßig in der kompakten Schichtbewölkung zwischen Nullgradgrenze und\nFL200.\n\nNullgradgrenze:\nZwischen FL090 im Norden und FL100 im Südwesten.\nAusgangs der Nacht im Norden zwischen FL050 und FL070 negative\nTemperaturen.\n\nInversionen:\nAb dem Abend bildet sich im Südwesten oberhalb von 3000 bis 5000 FT\nAMSL eine Absinkinversion.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nBerlin  14.52 | 15.33  | 06.28 | 07.10\nLeipzig  15.02 | 15.41  | 06.30 | 07.10\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nLuftfahrtberatungszentrale Berlin/Oe"
   },
   "EDZE": {
-   "bulletin": "FBEU40 EDZE 141200",
+   "bulletin": "FBEU40 EDZE 151200",
    "bereich": "West",
    "office": "EDZE",
    "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/luftsportberichte/fbeu40_edze_node.html",
-   "issued": "2026-12-14T12:00:00.000Z",
-   "validFrom": "2026-12-14T12:00:00.000Z",
-   "validTo": "2026-12-15T09:00:00.000Z",
+   "issued": "2026-12-15T12:00:00.000Z",
+   "validFrom": "2026-12-15T12:00:00.000Z",
+   "validTo": "2026-12-16T09:00:00.000Z",
    "areas": [
     "31",
     "32",
@@ -1436,18 +1415,18 @@
     "38",
     "39"
    ],
-   "fetched": "2026-12-14T14:38:39.080Z",
-   "text": "Wetterlage und -entwicklung:\nDie Warmfront eines Tiefs bei Island liegt stationär über\nWestdeutschland. Mit einer westlichen Höhenströmung wird sehr feuchte\nund milde Meeresluft herangeführt. Ab der Nacht zum Dienstag setzt\nsich Hochdruckeinfluss durch und die Bewölkung schichtet allmählich\naus. Es bleibt aber zunächst eine feuchte Grundschicht erhalten.\n\nWettergeschehen:\nWestlich des Rheins gebietsweise nur SCT SC mit Untergrenzen zwischen\n2500 und 5000 FT AMSL. Sonst BKN/OVC SC/AS/CI mit Untergrenzen\nzwischen 400 FT AGL und 1500 FT AMSL und Obergrenzen oberhalb von\nFL245. Bergland meist in Wolken. Teils etwas trockenere Schicht\nzwischen 4000 FT AMSL und FL070. Gebietsweise leichter, vereinzelt\nauch mäßiger Regen, teils mit Sprühregen vermischt.\n\nIm Nachmittagsverlauf ebenfalls Änderung, zum Abend allgemein\nabsinkende Untergrenzen auf 300 bis 900 FT AGL, Bergland weiterhin in\nWolken. Am späten Abend von Westen ausschichtende Bewölkung und dann\nBKN/OVC ST/SC mit Untergrenzen zwischen 300 FT AGL und 2000 FT AMSL,\nObergrenzen dann meist 3000-5000 FT AMSL. Darüber BKN/OVC AC/AS/CS\netwa ab FL060-070 bis oberhalb FL245.\n\nIm Laufe der Nacht von Westen her niederschlagsfrei dort dann\nObergrenze der tiefen Bewölkung überall bei etwa 3000 FT AMSL,\ndarüber dann BKN AC/CI ab FL120-130. Bergland weiterhin verbreitet in\nWolken und auch im Tiefland überwiegend BKN ST mit Untergrenzen\nzwischen 1000 und 2000 FT AMSL.\n\nAm Dienstagmorgen anheben des BKN ST/SC auf 1500 bis 2500 FT AMSL und\nniederschlagsfrei. Darüber weiterhin BKN AS/CI oberhalb von FL120.\nBesonders im Lee der Eifel kann geht die tiefe Bewölkung im\nVormittagsverlauf rasch in FEW/SCT über, wobei die Untergrenzen auf\n2500-3000 FT AMSL ansteigen, Obergrenzen dort um 4000 FT AMSL.\n\nSichtweite:\nWestlich des Rheins, 15-30 km. Sonst meist 5-15, bei mäßigem\nSprühregen auch um 3 km. Im höheren Bergland im gesamten Zeitraum\nmeist aufliegende Wolken und um 300 m. Im Laufe der Nacht zum\nDienstag verbreitet 10-30, im Münsterland und in Ostwestfalen\ngebietsweise um 5 km. Am Dienstagvormittag verbreitet zwischen 20 und\n40 km.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 31 - 34:\nAMSL  |  15 UTC  |  06 UTC  |\n 500FT | 220/15KT  08C | 230/15KT  08C |\n1000FT | 240/20KT  07C | 240/20KT  08C |\n1500FT | 260/30KT  06C | 270/30KT  08C |\n2000FT | 270/30KT  06C | 270/30KT  07C |\n3000FT | 280/25KT  04C | 270/25KT  05C |\n5000FT | 290/25KT  02C | 270/20KT  06C |\nFL100  | 310/35KT M01C | 280/25KT  00C |\n\nGAFOR-Gebiete 35 - 39:\nAMSL  |  15 UTC  |  06 UTC  |\n1000FT | 230/05KT  07C | 240/05KT  07C |\n1500FT | 250/15KT  05C | 260/20KT  06C |\n2000FT | 250/20KT  05C | 260/25KT  06C |\n3000FT | 280/30KT  03C | 280/25KT  04C |\n5000FT | 280/30KT  00C | 290/20KT  07C |\nFL100  | 320/40KT M01C | 290/25KT  01C |\n\nTurbulenz:\nNicht signifikant.\n\nVereisung:\nVerbreitet mäßig in der Bewölkung zwischen FZLVL und FL170. Zudem\nteils stark, zwischen FL080 und FL150.\nIm Verlauf der Nacht zum Dienstag abschwächende Vereisung und im\nWesten nur noch selten mäßig, häufig nicht mehr signifikant, Ausgangs\nder Nacht auch im Osten.\n\nNullgradgrenze:\n4000-5000 FT AMSL im Osten, um FL080 im Westen, dort teils auch\nmehrere zwischen 4500 FT AMSL und FL080.\nAm Abend auch im Osten auf FL080 ansteigend, im Westen dann um FL100.\nAusgangs der Nacht dann verbreitet in FL100-1110\n\nInversionen:\nAnfangs Aufgleitinversion zwischen FL060 und FL090.\nIn der Nacht dann Bildung einer etwa 5 Grad starken Absinkinversion\nzwischen 3000 und 5000 FT AMSL.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nDüsseldorf  15.25 | 16.04 | 06.50 | 07.30\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nRegionale Wetterberatungszentrale Essen/LS",
-   "fullText": "863\nFBEU40 EDZE 141200\nDeutscher Wetterdienst\nFlugwetterübersicht Bereich West\ngültig vom 14.12.2026, 12.00 UTC bis 15.12.2026, 09.00 UTC\n\nVorhersagebereich: GAFOR-Gebiete 31 bis 39\n\nWetterlage und -entwicklung:\nDie Warmfront eines Tiefs bei Island liegt stationär über\nWestdeutschland. Mit einer westlichen Höhenströmung wird sehr feuchte\nund milde Meeresluft herangeführt. Ab der Nacht zum Dienstag setzt\nsich Hochdruckeinfluss durch und die Bewölkung schichtet allmählich\naus. Es bleibt aber zunächst eine feuchte Grundschicht erhalten.\n\nWettergeschehen:\nWestlich des Rheins gebietsweise nur SCT SC mit Untergrenzen zwischen\n2500 und 5000 FT AMSL. Sonst BKN/OVC SC/AS/CI mit Untergrenzen\nzwischen 400 FT AGL und 1500 FT AMSL und Obergrenzen oberhalb von\nFL245. Bergland meist in Wolken. Teils etwas trockenere Schicht\nzwischen 4000 FT AMSL und FL070. Gebietsweise leichter, vereinzelt\nauch mäßiger Regen, teils mit Sprühregen vermischt.\n\nIm Nachmittagsverlauf ebenfalls Änderung, zum Abend allgemein\nabsinkende Untergrenzen auf 300 bis 900 FT AGL, Bergland weiterhin in\nWolken. Am späten Abend von Westen ausschichtende Bewölkung und dann\nBKN/OVC ST/SC mit Untergrenzen zwischen 300 FT AGL und 2000 FT AMSL,\nObergrenzen dann meist 3000-5000 FT AMSL. Darüber BKN/OVC AC/AS/CS\netwa ab FL060-070 bis oberhalb FL245.\n\nIm Laufe der Nacht von Westen her niederschlagsfrei dort dann\nObergrenze der tiefen Bewölkung überall bei etwa 3000 FT AMSL,\ndarüber dann BKN AC/CI ab FL120-130. Bergland weiterhin verbreitet in\nWolken und auch im Tiefland überwiegend BKN ST mit Untergrenzen\nzwischen 1000 und 2000 FT AMSL.\n\nAm Dienstagmorgen anheben des BKN ST/SC auf 1500 bis 2500 FT AMSL und\nniederschlagsfrei. Darüber weiterhin BKN AS/CI oberhalb von FL120.\nBesonders im Lee der Eifel kann geht die tiefe Bewölkung im\nVormittagsverlauf rasch in FEW/SCT über, wobei die Untergrenzen auf\n2500-3000 FT AMSL ansteigen, Obergrenzen dort um 4000 FT AMSL.\n\nSichtweite:\nWestlich des Rheins, 15-30 km. Sonst meist 5-15, bei mäßigem\nSprühregen auch um 3 km. Im höheren Bergland im gesamten Zeitraum\nmeist aufliegende Wolken und um 300 m. Im Laufe der Nacht zum\nDienstag verbreitet 10-30, im Münsterland und in Ostwestfalen\ngebietsweise um 5 km. Am Dienstagvormittag verbreitet zwischen 20 und\n40 km.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 31 - 34:\nAMSL  |  15 UTC  |  06 UTC  |\n 500FT | 220/15KT  08C | 230/15KT  08C |\n1000FT | 240/20KT  07C | 240/20KT  08C |\n1500FT | 260/30KT  06C | 270/30KT  08C |\n2000FT | 270/30KT  06C | 270/30KT  07C |\n3000FT | 280/25KT  04C | 270/25KT  05C |\n5000FT | 290/25KT  02C | 270/20KT  06C |\nFL100  | 310/35KT M01C | 280/25KT  00C |\n\nGAFOR-Gebiete 35 - 39:\nAMSL  |  15 UTC  |  06 UTC  |\n1000FT | 230/05KT  07C | 240/05KT  07C |\n1500FT | 250/15KT  05C | 260/20KT  06C |\n2000FT | 250/20KT  05C | 260/25KT  06C |\n3000FT | 280/30KT  03C | 280/25KT  04C |\n5000FT | 280/30KT  00C | 290/20KT  07C |\nFL100  | 320/40KT M01C | 290/25KT  01C |\n\nTurbulenz:\nNicht signifikant.\n\nVereisung:\nVerbreitet mäßig in der Bewölkung zwischen FZLVL und FL170. Zudem\nteils stark, zwischen FL080 und FL150.\nIm Verlauf der Nacht zum Dienstag abschwächende Vereisung und im\nWesten nur noch selten mäßig, häufig nicht mehr signifikant, Ausgangs\nder Nacht auch im Osten.\n\nNullgradgrenze:\n4000-5000 FT AMSL im Osten, um FL080 im Westen, dort teils auch\nmehrere zwischen 4500 FT AMSL und FL080.\nAm Abend auch im Osten auf FL080 ansteigend, im Westen dann um FL100.\nAusgangs der Nacht dann verbreitet in FL100-1110\n\nInversionen:\nAnfangs Aufgleitinversion zwischen FL060 und FL090.\nIn der Nacht dann Bildung einer etwa 5 Grad starken Absinkinversion\nzwischen 3000 und 5000 FT AMSL.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nDüsseldorf  15.25 | 16.04 | 06.50 | 07.30\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nRegionale Wetterberatungszentrale Essen/LS"
+   "fetched": "2026-12-15T11:44:11.127Z",
+   "text": "Wetterlage und -entwicklung:\nZwischen einem Hoch über Südwesteuropa und einem Tief bei Island\nfließt mit einer westlichen Strömung sehr milde Meeresluft nach\nWestdeutschland.\n\nWettergeschehen:\nVerbreitet BKN/OVC ST/SC, im Flachland westlich des Rheins\nUntergrenzen in 1500-2000 FT AGL, im Tiefland östlich des Rheins\nzunächst noch in 500-1000 FT AGL, im Bergland unter 500 FT AGL, teils\naufliegend, in der Eifel stark schwankende Untergrenzen. Obergrenzen\nmeist 5000 FT AMSL bis FL060, im äußersten Südwesten um 4000 FT AMSL.\nDarüber SCT/BKN LYR CI ab FL200 bis oberhalb von FL245. Im Norden\nzudem noch BKN AS/AC ab FL140, bis zum Abend abziehend. Anfangs in\nder Osthälfte vereinzelt noch leichter Sprühregen, am Nachmittag\nabklingend.\n\nAm Nachmittag im Tiefland östlich des Rheins Anheben der Untergrenzen\nauf 1000-2000 FT AGL, westlich des Rheins dann teilweise um 2500 FT\nAMSL. Im östlichen Bergland keine signifikante Besserung, in der\nEifel weiterhin zwischen 500 und 1500 FT AGL schwankende Ceiling.\nObergrenzen des ST/SC leicht absinkend auf 4000-5000 FT AMSL. In der\nWesthälfte einzelne Auflockerungen möglich.\n\nIm Laufe des Abends von Westen Übergang zu dünnem BKN SC in 2000-3000\nFT AMSL, Obergrenzen in 3500-4000 FT AMSL. Dadurch im Flachland\nweitere Besserung der Untergrenzen. Darüber nur noch dünne\nCI-Bewölkung deutlich oberhalb von FL245.\n\nIn der Nacht zum Mittwoch im Bergland wieder Ausbreiten und Absinken\nder ST-Bewölkung, bis zum Morgen wieder verbreitet BKN/OVC in 0-400\nFT AGL. Im Flachland wenig Änderungen bei den Untergrenzen. Ausgangs\nder Nacht vom nördlichen Niederrhein bis zum Münsterland unterhalb\nder SC-Schicht örtliche SCT/BKN ST-Felder in 800-1200 FT AGL möglich.\nObergrenzen wieder auf FL060 ansteigend.\n\nAm Mittwochvormittag meist BKN, örtlich SCT LYR SC. An Rhein und Ruhr\nvon Bonn bis Paderborn Untergrenzen meist um 3000 FT AMSL. Im\nNordwesten durch ST-Felder in 800-1500 FT AGL. Im Bergland weiterhin\n0-500 FT AGL. Obergrenzen um FL060, im Norden etwas höher, im Süden\netwas niedriger.\n\nSichtweite:\nWestlich des Rheins 20-40 km, östlich des Rheins anfangs noch stark\nunterschiedlich: teils bereits 15-30 km, teils noch dunstig bei 2-5\nkm. Im Flachland östlich des Rheins am Nachmittag und Abend ebenfalls\nauf 20-40 km ansteigend, im Bergland unter ST weiterhin dunstig. Im\nHochsauerland Nebel durch aufliegende Bewölkung.\nIn der kommenden Nacht vor allem im östlichen Bergland wieder\nAusweitung von Dunst und Nebel. Abseits davon kein signifikanter\nSichtrückgang.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 31 - 34:\nAMSL  |  15 UTC  |  06 UTC  |\n 500FT | 220/10KT  10C | 190/15KT  08C |\n1000FT | 230/15KT  09C | 210/20KT  08C |\n1500FT | 230/20KT  07C | 230/30KT  07C |\n2000FT | 240/25KT  06C | 230/30KT  06C |\n3000FT | 240/25KT  04C | 240/25KT  04C |\n5000FT | 240/20KT  07C | 250/25KT  00C |\nFL100  | 250/20KT M01C | 250/35KT  00C |\n\nGAFOR-Gebiete 35 - 39:\nAMSL  |  15 UTC  |  06 UTC  |\n1000FT | 200/05KT  09C | 180/05KT  07C |\n1500FT | 220/10KT  08C | 210/15KT  06C |\n2000FT | 230/15KT  07C | 220/20KT  06C |\n3000FT | 260/20KT  04C | 250/20KT  04C |\n5000FT | 240/20KT  07C | 250/20KT M00C |\nFL100  | 260/15KT  01C | 250/35KT  01C |\n\nTurbulenz:\nNicht signifikant.\n\nVereisung:\nMeist nicht signifikant oder keine.\n\nNullgradgrenze:\nFL095-100. Inversionsbedingt ab der kommenden Nacht kleine negative\nSchicht bei 5000-6000 FT AMSL.\n\nInversionen:\nAbsinkinversion um 5000 FT AMSL, zunächst im Süden stärker ausgeprägt\nals im Norden. In der Nacht zum Mittwoch Inversion zwischen FL055 und\nFL065.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nDüsseldorf  15.25 | 16.05 | 06.52 | 07.31\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nRegionale Wetterberatungszentrale Essen/Wg",
+   "fullText": "038\nFBEU40 EDZE 151200\nDeutscher Wetterdienst\nFlugwetterübersicht Bereich West\ngültig vom 15.12.2026, 12.00 UTC bis 16.12.2026, 09.00 UTC\n\nVorhersagebereich: GAFOR-Gebiete 31 bis 39\n\nWetterlage und -entwicklung:\nZwischen einem Hoch über Südwesteuropa und einem Tief bei Island\nfließt mit einer westlichen Strömung sehr milde Meeresluft nach\nWestdeutschland.\n\nWettergeschehen:\nVerbreitet BKN/OVC ST/SC, im Flachland westlich des Rheins\nUntergrenzen in 1500-2000 FT AGL, im Tiefland östlich des Rheins\nzunächst noch in 500-1000 FT AGL, im Bergland unter 500 FT AGL, teils\naufliegend, in der Eifel stark schwankende Untergrenzen. Obergrenzen\nmeist 5000 FT AMSL bis FL060, im äußersten Südwesten um 4000 FT AMSL.\nDarüber SCT/BKN LYR CI ab FL200 bis oberhalb von FL245. Im Norden\nzudem noch BKN AS/AC ab FL140, bis zum Abend abziehend. Anfangs in\nder Osthälfte vereinzelt noch leichter Sprühregen, am Nachmittag\nabklingend.\n\nAm Nachmittag im Tiefland östlich des Rheins Anheben der Untergrenzen\nauf 1000-2000 FT AGL, westlich des Rheins dann teilweise um 2500 FT\nAMSL. Im östlichen Bergland keine signifikante Besserung, in der\nEifel weiterhin zwischen 500 und 1500 FT AGL schwankende Ceiling.\nObergrenzen des ST/SC leicht absinkend auf 4000-5000 FT AMSL. In der\nWesthälfte einzelne Auflockerungen möglich.\n\nIm Laufe des Abends von Westen Übergang zu dünnem BKN SC in 2000-3000\nFT AMSL, Obergrenzen in 3500-4000 FT AMSL. Dadurch im Flachland\nweitere Besserung der Untergrenzen. Darüber nur noch dünne\nCI-Bewölkung deutlich oberhalb von FL245.\n\nIn der Nacht zum Mittwoch im Bergland wieder Ausbreiten und Absinken\nder ST-Bewölkung, bis zum Morgen wieder verbreitet BKN/OVC in 0-400\nFT AGL. Im Flachland wenig Änderungen bei den Untergrenzen. Ausgangs\nder Nacht vom nördlichen Niederrhein bis zum Münsterland unterhalb\nder SC-Schicht örtliche SCT/BKN ST-Felder in 800-1200 FT AGL möglich.\nObergrenzen wieder auf FL060 ansteigend.\n\nAm Mittwochvormittag meist BKN, örtlich SCT LYR SC. An Rhein und Ruhr\nvon Bonn bis Paderborn Untergrenzen meist um 3000 FT AMSL. Im\nNordwesten durch ST-Felder in 800-1500 FT AGL. Im Bergland weiterhin\n0-500 FT AGL. Obergrenzen um FL060, im Norden etwas höher, im Süden\netwas niedriger.\n\nSichtweite:\nWestlich des Rheins 20-40 km, östlich des Rheins anfangs noch stark\nunterschiedlich: teils bereits 15-30 km, teils noch dunstig bei 2-5\nkm. Im Flachland östlich des Rheins am Nachmittag und Abend ebenfalls\nauf 20-40 km ansteigend, im Bergland unter ST weiterhin dunstig. Im\nHochsauerland Nebel durch aufliegende Bewölkung.\nIn der kommenden Nacht vor allem im östlichen Bergland wieder\nAusweitung von Dunst und Nebel. Abseits davon kein signifikanter\nSichtrückgang.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 31 - 34:\nAMSL  |  15 UTC  |  06 UTC  |\n 500FT | 220/10KT  10C | 190/15KT  08C |\n1000FT | 230/15KT  09C | 210/20KT  08C |\n1500FT | 230/20KT  07C | 230/30KT  07C |\n2000FT | 240/25KT  06C | 230/30KT  06C |\n3000FT | 240/25KT  04C | 240/25KT  04C |\n5000FT | 240/20KT  07C | 250/25KT  00C |\nFL100  | 250/20KT M01C | 250/35KT  00C |\n\nGAFOR-Gebiete 35 - 39:\nAMSL  |  15 UTC  |  06 UTC  |\n1000FT | 200/05KT  09C | 180/05KT  07C |\n1500FT | 220/10KT  08C | 210/15KT  06C |\n2000FT | 230/15KT  07C | 220/20KT  06C |\n3000FT | 260/20KT  04C | 250/20KT  04C |\n5000FT | 240/20KT  07C | 250/20KT M00C |\nFL100  | 260/15KT  01C | 250/35KT  01C |\n\nTurbulenz:\nNicht signifikant.\n\nVereisung:\nMeist nicht signifikant oder keine.\n\nNullgradgrenze:\nFL095-100. Inversionsbedingt ab der kommenden Nacht kleine negative\nSchicht bei 5000-6000 FT AMSL.\n\nInversionen:\nAbsinkinversion um 5000 FT AMSL, zunächst im Süden stärker ausgeprägt\nals im Norden. In der Nacht zum Mittwoch Inversion zwischen FL055 und\nFL065.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nDüsseldorf  15.25 | 16.05 | 06.52 | 07.31\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nRegionale Wetterberatungszentrale Essen/Wg"
   },
   "EDZF": {
-   "bulletin": "FBEU40 EDZF 141200",
+   "bulletin": "FBEU40 EDZF 151200",
    "bereich": "Mitte",
    "office": "EDZF",
    "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/luftsportberichte/fbeu40_edzf_node.html",
-   "issued": "2026-12-14T12:00:00.000Z",
-   "validFrom": "2026-12-14T12:00:00.000Z",
-   "validTo": "2026-12-15T09:00:00.000Z",
+   "issued": "2026-12-15T12:00:00.000Z",
+   "validFrom": "2026-12-15T12:00:00.000Z",
+   "validTo": "2026-12-16T09:00:00.000Z",
    "areas": [
     "41",
     "42",
@@ -1462,18 +1441,18 @@
     "53",
     "61"
    ],
-   "fetched": "2026-12-14T14:38:39.282Z",
-   "text": "Wetterlage und -entwicklung:\nEin nahezu okkludiertes Frontensystem eines Tiefs bei Island bestimmt\ndas Wettergeschehen. Unter einer nordwestlichen Höhenströmung fließt\nhochreichend feuchte, stabil geschichtete und milde Luft ein. In der\nNacht zum Dienstag dreht die Strömung leicht auf West und die Front\nzieht ostwärts ab. Rückseitig setzt sich Hochdruckeinfluss durch, der\ndie teils sehr milde Luftmasse nach und nach abtrocknen lässt.\n\nWettergeschehen:\nAm Nachmittag zeigt sich verbreitet BKN LYR SC/AC/CI, meist mit Basis\nzwischen 2000-3000 FT AMSL und Obergrenzen um FL220, über dem\nsüdlichen Baden-Württemberg bei FL180. Meist fällt daraus leichter,\nzeitweise auch mäßiger Regen oder Sprühregen.\n\nIm Laufe der ersten Nachthälfte intensiviert sich der Niederschlag\nüber Nord- Osthessen vorübergehend und die Wolkenbasis sinkt\nzeitweise leicht auf 1500-2000 FT AMSL ab. Das Bergland ist dann\nmeist in Wolken. Westlich des Rheins und dem südlichen\nBaden-Württemberg lockert die Bewölkung etwas auf, die Basis liegt\ndort zwischen 4000 FT AMSL und FL060, lokal zeigt sich darunter\njedoch ST um 1500 FT AMSL und es können sich Dunstfelder ausbilden.\n\nIm Laufe der zweiten Nachthälfte ziehen die Niederschläge\nweitestgehend ostwärts ab. Über Hessen, Rheinland-Pfalz und dem\nSaarland liegt die Basis der meist stark ausgeschichteten Bewölkung\nbei 1500-2500 FT AMSL, über dem Süden sehr uneinheitlich zwischen\n3000 FT AMSL und FL060. Obergrenzen allgemein um FL160 mit dünnen CI\noberhalb FL220.\n\nAm Vormittag lockert die Bewölkung immer weiter zu SCT/BKN auf. Meist\nzeigt sich dann AC zwischen FL100-130 und CI oberhalb FL200. Über\nweiten Teilen von Hessen, Baden-Württemberg und dem Saarland zeigt\nsich darunter jedoch weiterhin ST/SC zwischen 1500-4000 FT AMSL.\nLokal Dunstfelder lösen sich nach und nach auf. Bis in den Nachmittag\nhebt der ST/SC über dem Norden und der Mitte leicht auf etwa 2500 FT\nAMSL an, darüber weiterhin die AC-Felder. Über dem südlichen\nBaden-Württemberg ist es teils wolkenfrei.\n\nSichtweite:\n20-35 km. Im Niederschlag auf 10-20 km, bei hohem Sprühregenanteil\nauch auf bis zu 2 km reduziert, lokal im Dunst 1-5 km.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 41 - 47:\nAMSL  |  15 UTC  |  06 UTC  |\n1000FT | 210/05KT  06C | 210/10KT  06C |\n1500FT | 240/15KT  05C | 240/15KT  06C |\n2000FT | 260/15KT  04C | 260/20KT  06C |\n3000FT | 290/25KT  02C | 280/25KT  04C |\n5000FT | 290/25KT M01C | 300/25KT  09C |\nFL100  | 330/40KT M03C | 300/25KT  02C |\n\nGAFOR-Gebiete 50 - 53, 61:\nAMSL  |  15 UTC  |  06 UTC  |\n1000FT | 220/15KT  07C | 210/15KT  07C |\n1500FT | 240/20KT  06C | 220/20KT  07C |\n2000FT | 250/20KT  05C | 240/15KT  07C |\n3000FT | 270/25KT  02C | 270/20KT  04C |\n5000FT | 280/20KT M01C | 280/20KT  05C |\nFL100  | 330/40KT M03C | 320/20KT  01C |\n\nTurbulenz:\nIn der kommenden Nacht über der Rhön mäßig unterhalb FL060. Sonst\nnicht signifikant.\n\nVereisung:\nAm Nachmittag dem Norden und der Mitte verbreitet zwischen FZLVL und\nFL180, im Süden meist zwischen FL070 und FL180.\nIm Laufe der ersten Nachthälfte entlang und westlich des Rheins\nabschwächend und meist nicht mehr signifikant. Östlich davon kaum\nverändert. Im Laufe der zweiten Nachthälfte auch dort weiter\nabschwächend und nur noch lokal mäßig in meist flachen SC oder AC\nSchichten.\n\nNullgradgrenze:\nAnfangs zwischen 3500-4500 FT AMSL, nachfolgend von Westen rasch\nansteigen. Am Abend entlang und westlich des Rheins bereits auf\nFL080-095, in der zweiten Nachthälfte auf Dienstag im gesamten Gebiet\num FL095, im Westen bis FL105. Dienstagnachmittag zwischen FL100-110.\n\nInversionen:\nAb der kommenden Nacht verbreitete Absinkinversion zwischen 4500 FT\nAMSL und FL070.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nGießen  15.20 | 15.59 | 06.40 | 07.20\nKarlsruhe  15.29 | 16.06 | 06.35 | 07.13\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nFlugwetterzentrale Frankfurt/CH",
-   "fullText": "598\nFBEU40 EDZF 141200\nDeutscher Wetterdienst\nFlugwetterübersicht Bereich Mitte\ngültig vom 14.12.2026, 12.00 UTC bis 15.12.2026, 09.00 UTC\n\nVorhersagebereich: GAFOR-Gebiete 41 bis 47, 50 bis 53, 61\n\nWetterlage und -entwicklung:\nEin nahezu okkludiertes Frontensystem eines Tiefs bei Island bestimmt\ndas Wettergeschehen. Unter einer nordwestlichen Höhenströmung fließt\nhochreichend feuchte, stabil geschichtete und milde Luft ein. In der\nNacht zum Dienstag dreht die Strömung leicht auf West und die Front\nzieht ostwärts ab. Rückseitig setzt sich Hochdruckeinfluss durch, der\ndie teils sehr milde Luftmasse nach und nach abtrocknen lässt.\n\nWettergeschehen:\nAm Nachmittag zeigt sich verbreitet BKN LYR SC/AC/CI, meist mit Basis\nzwischen 2000-3000 FT AMSL und Obergrenzen um FL220, über dem\nsüdlichen Baden-Württemberg bei FL180. Meist fällt daraus leichter,\nzeitweise auch mäßiger Regen oder Sprühregen.\n\nIm Laufe der ersten Nachthälfte intensiviert sich der Niederschlag\nüber Nord- Osthessen vorübergehend und die Wolkenbasis sinkt\nzeitweise leicht auf 1500-2000 FT AMSL ab. Das Bergland ist dann\nmeist in Wolken. Westlich des Rheins und dem südlichen\nBaden-Württemberg lockert die Bewölkung etwas auf, die Basis liegt\ndort zwischen 4000 FT AMSL und FL060, lokal zeigt sich darunter\njedoch ST um 1500 FT AMSL und es können sich Dunstfelder ausbilden.\n\nIm Laufe der zweiten Nachthälfte ziehen die Niederschläge\nweitestgehend ostwärts ab. Über Hessen, Rheinland-Pfalz und dem\nSaarland liegt die Basis der meist stark ausgeschichteten Bewölkung\nbei 1500-2500 FT AMSL, über dem Süden sehr uneinheitlich zwischen\n3000 FT AMSL und FL060. Obergrenzen allgemein um FL160 mit dünnen CI\noberhalb FL220.\n\nAm Vormittag lockert die Bewölkung immer weiter zu SCT/BKN auf. Meist\nzeigt sich dann AC zwischen FL100-130 und CI oberhalb FL200. Über\nweiten Teilen von Hessen, Baden-Württemberg und dem Saarland zeigt\nsich darunter jedoch weiterhin ST/SC zwischen 1500-4000 FT AMSL.\nLokal Dunstfelder lösen sich nach und nach auf. Bis in den Nachmittag\nhebt der ST/SC über dem Norden und der Mitte leicht auf etwa 2500 FT\nAMSL an, darüber weiterhin die AC-Felder. Über dem südlichen\nBaden-Württemberg ist es teils wolkenfrei.\n\nSichtweite:\n20-35 km. Im Niederschlag auf 10-20 km, bei hohem Sprühregenanteil\nauch auf bis zu 2 km reduziert, lokal im Dunst 1-5 km.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 41 - 47:\nAMSL  |  15 UTC  |  06 UTC  |\n1000FT | 210/05KT  06C | 210/10KT  06C |\n1500FT | 240/15KT  05C | 240/15KT  06C |\n2000FT | 260/15KT  04C | 260/20KT  06C |\n3000FT | 290/25KT  02C | 280/25KT  04C |\n5000FT | 290/25KT M01C | 300/25KT  09C |\nFL100  | 330/40KT M03C | 300/25KT  02C |\n\nGAFOR-Gebiete 50 - 53, 61:\nAMSL  |  15 UTC  |  06 UTC  |\n1000FT | 220/15KT  07C | 210/15KT  07C |\n1500FT | 240/20KT  06C | 220/20KT  07C |\n2000FT | 250/20KT  05C | 240/15KT  07C |\n3000FT | 270/25KT  02C | 270/20KT  04C |\n5000FT | 280/20KT M01C | 280/20KT  05C |\nFL100  | 330/40KT M03C | 320/20KT  01C |\n\nTurbulenz:\nIn der kommenden Nacht über der Rhön mäßig unterhalb FL060. Sonst\nnicht signifikant.\n\nVereisung:\nAm Nachmittag dem Norden und der Mitte verbreitet zwischen FZLVL und\nFL180, im Süden meist zwischen FL070 und FL180.\nIm Laufe der ersten Nachthälfte entlang und westlich des Rheins\nabschwächend und meist nicht mehr signifikant. Östlich davon kaum\nverändert. Im Laufe der zweiten Nachthälfte auch dort weiter\nabschwächend und nur noch lokal mäßig in meist flachen SC oder AC\nSchichten.\n\nNullgradgrenze:\nAnfangs zwischen 3500-4500 FT AMSL, nachfolgend von Westen rasch\nansteigen. Am Abend entlang und westlich des Rheins bereits auf\nFL080-095, in der zweiten Nachthälfte auf Dienstag im gesamten Gebiet\num FL095, im Westen bis FL105. Dienstagnachmittag zwischen FL100-110.\n\nInversionen:\nAb der kommenden Nacht verbreitete Absinkinversion zwischen 4500 FT\nAMSL und FL070.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nGießen  15.20 | 15.59 | 06.40 | 07.20\nKarlsruhe  15.29 | 16.06 | 06.35 | 07.13\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nFlugwetterzentrale Frankfurt/CH"
+   "fetched": "2026-12-15T11:44:11.392Z",
+   "text": "Wetterlage und -entwicklung:\nHochdruckeinfluss und eine sehr milde Luftmasse bestimmt das\nWettergeschehen im Vorhersagebereich. Die feuchte Luftmasse trocknet\ninsbesondere in den mittleren und höheren Höhen zunehmend ab. Zurück\nbleibt bodennah feuchte Luft, die im südlichen Baden-Württemberg\ntagsüber vorübergehend abtrocknet, bevor sich in der Nacht zum\nMittwoch gebietsweise eine feuchte Grundschicht ausbildet.\n\nWettergeschehen:\nEtwa nördlich einer Linie Ortenau-Ostalb des liegt SCT/BKN SC mit\nUntergrenzen in 20000-3000 FT AMSL und Obergrenzen in 4000-5000 FT\nAMSL, vereinzelt zeigen sich auch größere Auflockerungen. Die Berge\nbefinden sich in Wolken. Über dem mittleren und südlichen\nBaden-Württemberg ist die tiefe Bewölkung deutlich aufgelockerter und\ntritt als dünner FEW/SCT SC in 3000-5000 FT AMSL auf. Gebietsweise\nziehen oberhalb von Fl200 CI-Felder durch. Verbreitet ist es trocken.\n\nIm Nachmittagsverlauf löst sich die Bewölkung im Süden oftmals auf,\nsodass es dann öfters wolkenfrei ist oder nur noch wenige Reste des\nSC übrigbleiben. In den anderen Gebieten ändert sich nichts\nGrundlegendes. Es bleibt niederschlagsfrei.\n\nAbends und in der Nacht zum Mittwoch liegt in der Nordhälfte\nverbreitet BKN SC in 2000-3000 FT AMSL vor, die Obergrenzen sind um\n4000 FT AMSL zu finden. Lokal sind Auflockerungen möglich, dann\nbildet sich aber rasch Dunst und Nebel aus. In der Südhälfte bildet\nsich nach einem klaren Beginn gebietsweise ST in wenigen hundert FT\nAGL, Obergrenzen um 2500 FT AMLS oder auch Nebel. Die Hochlagen des\nSchwarzwaldes bleiben wolkenfrei. Niederschlag wird nicht erwartet.\n\nAm Mittwochmorgen lösen sich Dunst und Nebel nur zögerlich auf und\ngegenüber den Nachtstunden gibt es zunächst kaum Änderungen.\n\nSichtweite:\nIn der Nordhälfte meist 20-40 km, im Süden 40-70 km. In der kommenden\nNacht im Dunst 1-5 km, im Nebel unter 1 km.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 41 - 47:\nAMSL  |  15 UTC  |  06 UTC  |\n1000FT | 210/10KT  08C | 200/05KT  07C |\n1500FT | 230/15KT  07C | 210/15KT  06C |\n2000FT | 240/15KT  06C | 220/20KT  05C |\n3000FT | 260/15KT  05C | 260/20KT  05C |\n5000FT | 260/15KT  05C | 260/20KT  01C |\nFL100  | 280/20KT  02C | 260/35KT  01C |\n\nGAFOR-Gebiete 50 - 53, 61:\nAMSL  |  15 UTC  |  06 UTC  |\n1000FT | 220/05KT  09C | 220/10KT  06C |\n1500FT | 230/10KT  09C | 220/10KT  06C |\n2000FT | 240/10KT  08C | 220/10KT  06C |\n3000FT | 270/10KT  05C | 220/10KT  05C |\n5000FT | 260/10KT  09C | 240/20KT  06C |\nFL100  | 270/20KT  00C | 250/25KT M00C |\n\nTurbulenz:\nNicht signifikant.\n\nVereisung:\nNicht signifikant.\n\nNullgradgrenze:\nIm Süden FL105-110, im Norden um FL100.\n\nInversionen:\nAbsinkinversion zwischen 4000 FT AMSL und FL060. Vor allem im Süden\nin der Nacht zum Mittwoch schwache Bodeninversion.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nGießen  15.21 | 15.59 | 06.41 | 07.20\nKarlsruhe  15.29 | 16.05 | 06.37 | 07.14\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nFlugwetterzentrale Frankfurt/Sd",
+   "fullText": "467\nFBEU40 EDZF 151200\nDeutscher Wetterdienst\nFlugwetterübersicht Bereich Mitte\ngültig vom 15.12.2026, 12.00 UTC bis 16.12.2026, 09.00 UTC\n\nVorhersagebereich: GAFOR-Gebiete 41 bis 47, 50 bis 53, 61\n\nWetterlage und -entwicklung:\nHochdruckeinfluss und eine sehr milde Luftmasse bestimmt das\nWettergeschehen im Vorhersagebereich. Die feuchte Luftmasse trocknet\ninsbesondere in den mittleren und höheren Höhen zunehmend ab. Zurück\nbleibt bodennah feuchte Luft, die im südlichen Baden-Württemberg\ntagsüber vorübergehend abtrocknet, bevor sich in der Nacht zum\nMittwoch gebietsweise eine feuchte Grundschicht ausbildet.\n\nWettergeschehen:\nEtwa nördlich einer Linie Ortenau-Ostalb des liegt SCT/BKN SC mit\nUntergrenzen in 20000-3000 FT AMSL und Obergrenzen in 4000-5000 FT\nAMSL, vereinzelt zeigen sich auch größere Auflockerungen. Die Berge\nbefinden sich in Wolken. Über dem mittleren und südlichen\nBaden-Württemberg ist die tiefe Bewölkung deutlich aufgelockerter und\ntritt als dünner FEW/SCT SC in 3000-5000 FT AMSL auf. Gebietsweise\nziehen oberhalb von Fl200 CI-Felder durch. Verbreitet ist es trocken.\n\nIm Nachmittagsverlauf löst sich die Bewölkung im Süden oftmals auf,\nsodass es dann öfters wolkenfrei ist oder nur noch wenige Reste des\nSC übrigbleiben. In den anderen Gebieten ändert sich nichts\nGrundlegendes. Es bleibt niederschlagsfrei.\n\nAbends und in der Nacht zum Mittwoch liegt in der Nordhälfte\nverbreitet BKN SC in 2000-3000 FT AMSL vor, die Obergrenzen sind um\n4000 FT AMSL zu finden. Lokal sind Auflockerungen möglich, dann\nbildet sich aber rasch Dunst und Nebel aus. In der Südhälfte bildet\nsich nach einem klaren Beginn gebietsweise ST in wenigen hundert FT\nAGL, Obergrenzen um 2500 FT AMLS oder auch Nebel. Die Hochlagen des\nSchwarzwaldes bleiben wolkenfrei. Niederschlag wird nicht erwartet.\n\nAm Mittwochmorgen lösen sich Dunst und Nebel nur zögerlich auf und\ngegenüber den Nachtstunden gibt es zunächst kaum Änderungen.\n\nSichtweite:\nIn der Nordhälfte meist 20-40 km, im Süden 40-70 km. In der kommenden\nNacht im Dunst 1-5 km, im Nebel unter 1 km.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 41 - 47:\nAMSL  |  15 UTC  |  06 UTC  |\n1000FT | 210/10KT  08C | 200/05KT  07C |\n1500FT | 230/15KT  07C | 210/15KT  06C |\n2000FT | 240/15KT  06C | 220/20KT  05C |\n3000FT | 260/15KT  05C | 260/20KT  05C |\n5000FT | 260/15KT  05C | 260/20KT  01C |\nFL100  | 280/20KT  02C | 260/35KT  01C |\n\nGAFOR-Gebiete 50 - 53, 61:\nAMSL  |  15 UTC  |  06 UTC  |\n1000FT | 220/05KT  09C | 220/10KT  06C |\n1500FT | 230/10KT  09C | 220/10KT  06C |\n2000FT | 240/10KT  08C | 220/10KT  06C |\n3000FT | 270/10KT  05C | 220/10KT  05C |\n5000FT | 260/10KT  09C | 240/20KT  06C |\nFL100  | 270/20KT  00C | 250/25KT M00C |\n\nTurbulenz:\nNicht signifikant.\n\nVereisung:\nNicht signifikant.\n\nNullgradgrenze:\nIm Süden FL105-110, im Norden um FL100.\n\nInversionen:\nAbsinkinversion zwischen 4000 FT AMSL und FL060. Vor allem im Süden\nin der Nacht zum Mittwoch schwache Bodeninversion.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nGießen  15.21 | 15.59 | 06.41 | 07.20\nKarlsruhe  15.29 | 16.05 | 06.37 | 07.14\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nFlugwetterzentrale Frankfurt/Sd"
   },
   "EDZH": {
-   "bulletin": "FBEU40 EDZH 141200",
+   "bulletin": "FBEU40 EDZH 151200",
    "bereich": "Nord",
    "office": "EDZH",
    "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/luftsportberichte/fbeu40_edzh_node.html",
-   "issued": "2026-12-14T12:00:00.000Z",
-   "validFrom": "2026-12-14T12:00:00.000Z",
-   "validTo": "2026-12-15T09:00:00.000Z",
+   "issued": "2026-12-15T12:00:00.000Z",
+   "validFrom": "2026-12-15T12:00:00.000Z",
+   "validTo": "2026-12-16T09:00:00.000Z",
    "areas": [
     "00",
     "01",
@@ -1487,18 +1466,18 @@
     "09",
     "10"
    ],
-   "fetched": "2026-12-14T14:38:39.447Z",
-   "text": "Wetterlage und -entwicklung:\nEine Luftmassengrenze trennt entlang einer Linie Flensburg-Kiel-Harz\nkalte und etwas trockenere Meeresluft im Osten von sehr milder und\nfeuchter Meeresluft im Westen. Im weiteren Tagesverlauf zieht die\nLinie weiter nach Osten ab. Ab den frühen Abendstunden greift von\nWesten die Warmfront eines Tiefs bei Island über und lässt nochmals\netwas feuchtere Luft einsickern. Gegen Mitternacht erreicht die Front\netwa die Elbe, rückseitig bleibt jedoch zunächst eine feuchte\nLuftmasse wetteraktiv.\n\nWettergeschehen:\nZu Beginn zeigt sich von der Deutsch-Dänischen Grenze über den Süden\nSchleswig-Holsteins, dem Alte Land und der Lüneburger Heide bis zum\nHarz verbreitet BKN/OVC ST/SC/AS/AC/CI mit Untergrenzen in 200-400 FT\nAGL, lokal kann die Bewölkung aufliegen. Die Obergrenzen liegen\noberhalb von FL245. Daraus fällt mit Sprühregen durchsetzter Regen.\nWestlich des beschriebenen Streifens liegen die Untergrenzen des\nBKN/OVC ST/SC/AS/AC/CI meist um 800 FT AGL, mit Obergrenzen ebenfalls\noberhalb FL245. Auch dort kommt es zu Regen und Sprühregen,\nNiederschlagsfreie Abschnitte sind allerdings etwas wahrscheinlicher.\n\nÜber der See zeigt sich der BKN/OVC SC/AS/AC/CI mit etwas höheren\nUntergrenzen um 2500-3500 FT AMSL, allerdings kommt es wiederholt zu\nSCT/BKN ST Feldern um 300 FT AGL. Die Obergrenzen liegen oberhalb von\nFL245. Das Bergland liegt im Nachmittags- und Abendverlauf zeitweise\nin Wolken. Im Lee der Mittelgebirge können die Untergrenzen\nzeitweilig und kleinräumig auf 1000-1500 FT AMSL ansteigen.\n\nIn der Nacht zum Dienstag schwächen sich dann von Westen und Norden\ndie Niederschläge ab, kommen verbreitet allerdings nicht zum\nvollständigen erliegen. Die Untergrenzen bleiben allerdings\nweittestgehend unverändert.\n\nAuch am Dienstag kann es im gesamten Vorhersagegebiet wiederholt\nRegen oder Sprühregen aus BKN/OVC ST/SC/AC/CI mit Untergrenzen\nzwischen 400 FT AGL im Norden und Osten und 800-1000 FT AGL in weiten\nTeilen Niedersachsens geben.\n\nSichtweite:\nAbseits der Niederschläge 15-30 km, im Niederschlag Rückgang auf 6-10\nkm, bei hoher Intensität und/oder Sprühregen 2-6 km. In Zonen mit\naufliegender Bewölkung 300-600 m.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 00-04:\nAMSL  |  15 UTC  |  03 UTC  |\n 500FT | 180/10KT  04C | 260/20KT  08C |\n1000FT | 210/15KT  05C | 270/30KT  08C |\n1500FT | 240/15KT  05C | 280/30KT  08C |\n2000FT | 240/15KT  04C | 290/30KT  09C |\n3000FT | 250/15KT  00C | 290/30KT  07C |\n5000FT | 250/15KT M01C | 290/35KT  06C |\nFL100  | 320/35KT M03C | 300/35KT M01C |\n\nGAFOR-Gebiete 05-10:\nAMSL  |  15 UTC  |  03 UTC  |\n 500FT | 240/10KT  07C | 250/20KT  08C |\n1000FT | 250/20KT  05C | 250/25KT  07C |\n1500FT | 270/20KT  05C | 270/40KT  07C |\n2000FT | 280/20KT  04C | 270/40KT  07C |\n3000FT | 280/20KT  01C | 280/35KT  07C |\n5000FT | 280/20KT M01C | 300/30KT  06C |\nFL100  | 320/40KT M04C | 310/40KT M01C |\n\nTurbulenz:\nMit Aufzug der Warmfront von Westen mäßig unterhalb von 3000 FT AMSL,\nam Abend das östliche Niedersachsen und in der zweiten Nachthälfte\nzum Dienstag auch den Südwesten Schleswig-Holsteins erreichend. Bis\nzum Berichtsende anhaltend.\n\nVereisung:\nOberhalb der Nullgradgrenze in der vorhandenen Bewölkung meist mäßig\nbis etwa FL200.\n\nNullgradgrenze:\nIm Osten zwischen 3500 FT AMSL und 4500 FT AMSL, Von Westen auf FL080\nansteigend, zum Sonnenuntergang etwa die Weser und Fulda erreichend.\nIn der Nacht zum Dienstag rasch das gesamte Gebiet erfassend und auf\nFL090-100 ansteigend.\n\nInversionen:\nWechsel von Isothermie und schwacher Inversion unterhalb von etwa\nFL050. Am Dienstag Vormittag zeitweise signifikante Feuchteabnahme\nzwischen etwa FL060 und FL110.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nSchleswig  14.56 | 15.40 | 06.53 | 07.37\nHannover  15.07 | 15.48 | 06.44 | 07.25\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nLuftfahrtberatungszentrale Hamburg/SC",
-   "fullText": "593\nFBEU40 EDZH 141200\nDeutscher Wetterdienst\nFlugwetterübersicht Bereich Nord\ngültig vom 14.12.2026, 12.00 UTC bis 15.12.2026, 09.00 UTC\n\nVorhersagebereich: GAFOR-Gebiete 00 bis 10\n\nWetterlage und -entwicklung:\nEine Luftmassengrenze trennt entlang einer Linie Flensburg-Kiel-Harz\nkalte und etwas trockenere Meeresluft im Osten von sehr milder und\nfeuchter Meeresluft im Westen. Im weiteren Tagesverlauf zieht die\nLinie weiter nach Osten ab. Ab den frühen Abendstunden greift von\nWesten die Warmfront eines Tiefs bei Island über und lässt nochmals\netwas feuchtere Luft einsickern. Gegen Mitternacht erreicht die Front\netwa die Elbe, rückseitig bleibt jedoch zunächst eine feuchte\nLuftmasse wetteraktiv.\n\nWettergeschehen:\nZu Beginn zeigt sich von der Deutsch-Dänischen Grenze über den Süden\nSchleswig-Holsteins, dem Alte Land und der Lüneburger Heide bis zum\nHarz verbreitet BKN/OVC ST/SC/AS/AC/CI mit Untergrenzen in 200-400 FT\nAGL, lokal kann die Bewölkung aufliegen. Die Obergrenzen liegen\noberhalb von FL245. Daraus fällt mit Sprühregen durchsetzter Regen.\nWestlich des beschriebenen Streifens liegen die Untergrenzen des\nBKN/OVC ST/SC/AS/AC/CI meist um 800 FT AGL, mit Obergrenzen ebenfalls\noberhalb FL245. Auch dort kommt es zu Regen und Sprühregen,\nNiederschlagsfreie Abschnitte sind allerdings etwas wahrscheinlicher.\n\nÜber der See zeigt sich der BKN/OVC SC/AS/AC/CI mit etwas höheren\nUntergrenzen um 2500-3500 FT AMSL, allerdings kommt es wiederholt zu\nSCT/BKN ST Feldern um 300 FT AGL. Die Obergrenzen liegen oberhalb von\nFL245. Das Bergland liegt im Nachmittags- und Abendverlauf zeitweise\nin Wolken. Im Lee der Mittelgebirge können die Untergrenzen\nzeitweilig und kleinräumig auf 1000-1500 FT AMSL ansteigen.\n\nIn der Nacht zum Dienstag schwächen sich dann von Westen und Norden\ndie Niederschläge ab, kommen verbreitet allerdings nicht zum\nvollständigen erliegen. Die Untergrenzen bleiben allerdings\nweittestgehend unverändert.\n\nAuch am Dienstag kann es im gesamten Vorhersagegebiet wiederholt\nRegen oder Sprühregen aus BKN/OVC ST/SC/AC/CI mit Untergrenzen\nzwischen 400 FT AGL im Norden und Osten und 800-1000 FT AGL in weiten\nTeilen Niedersachsens geben.\n\nSichtweite:\nAbseits der Niederschläge 15-30 km, im Niederschlag Rückgang auf 6-10\nkm, bei hoher Intensität und/oder Sprühregen 2-6 km. In Zonen mit\naufliegender Bewölkung 300-600 m.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 00-04:\nAMSL  |  15 UTC  |  03 UTC  |\n 500FT | 180/10KT  04C | 260/20KT  08C |\n1000FT | 210/15KT  05C | 270/30KT  08C |\n1500FT | 240/15KT  05C | 280/30KT  08C |\n2000FT | 240/15KT  04C | 290/30KT  09C |\n3000FT | 250/15KT  00C | 290/30KT  07C |\n5000FT | 250/15KT M01C | 290/35KT  06C |\nFL100  | 320/35KT M03C | 300/35KT M01C |\n\nGAFOR-Gebiete 05-10:\nAMSL  |  15 UTC  |  03 UTC  |\n 500FT | 240/10KT  07C | 250/20KT  08C |\n1000FT | 250/20KT  05C | 250/25KT  07C |\n1500FT | 270/20KT  05C | 270/40KT  07C |\n2000FT | 280/20KT  04C | 270/40KT  07C |\n3000FT | 280/20KT  01C | 280/35KT  07C |\n5000FT | 280/20KT M01C | 300/30KT  06C |\nFL100  | 320/40KT M04C | 310/40KT M01C |\n\nTurbulenz:\nMit Aufzug der Warmfront von Westen mäßig unterhalb von 3000 FT AMSL,\nam Abend das östliche Niedersachsen und in der zweiten Nachthälfte\nzum Dienstag auch den Südwesten Schleswig-Holsteins erreichend. Bis\nzum Berichtsende anhaltend.\n\nVereisung:\nOberhalb der Nullgradgrenze in der vorhandenen Bewölkung meist mäßig\nbis etwa FL200.\n\nNullgradgrenze:\nIm Osten zwischen 3500 FT AMSL und 4500 FT AMSL, Von Westen auf FL080\nansteigend, zum Sonnenuntergang etwa die Weser und Fulda erreichend.\nIn der Nacht zum Dienstag rasch das gesamte Gebiet erfassend und auf\nFL090-100 ansteigend.\n\nInversionen:\nWechsel von Isothermie und schwacher Inversion unterhalb von etwa\nFL050. Am Dienstag Vormittag zeitweise signifikante Feuchteabnahme\nzwischen etwa FL060 und FL110.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nSchleswig  14.56 | 15.40 | 06.53 | 07.37\nHannover  15.07 | 15.48 | 06.44 | 07.25\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nLuftfahrtberatungszentrale Hamburg/SC"
+   "fetched": "2026-12-15T11:44:11.670Z",
+   "text": "Wetterlage und -entwicklung:\nDie wellende Kaltfront eines Islandtiefs erstreckt sich von\nSüdschweden über den Norden Schleswig-Holsteins nach Westen und\nverlagert sich langsam nordostwärts. Südlich dieser Front fließt in\neinem breiten Warmsektor mit einer südwestlichen Strömung sehr\nfeuchte, milde Luft in den Vorhersagebereich. Ab dem späten\nNachmittag gelangt die Luftmasse von Süden her zögerlich unter\nZwischenhocheinfluss.\n\nWettergeschehen:\nVerbreitet OVC ST/SC/AS/CI mit Untergrenzen in 300-700 FT AGL, im\nNorden teils auch bei 100-200 FT AGL, Obergrenzen oberhalb von FL245.\nDie Berge sind in Wolken. Aus dieser Bewölkung fällt immer wieder\nSprühregen.\n\nAb dem späten Nachmittag lässt der Niederschlag im Süden langsam nach\nund die Bewölkung geht in SCT/BKN SC mit Untergrenze bei 1000-2000 FT\nAMSL über, Obergrenzen um FL060. Darüber ziehen SCT/BKN AC/CI in\nSchichten oberhalb von FL150 durch. Diese Wetterbedingungen dehnen\nsich langsam weiter nordostwärts aus und erreichen in der ersten\nNachthälfte die südliche Deutsche Bucht und die Elbe, während\nnördlich davon die Untergrenzen langsam auf 500-900 FT AGL anheben.\n\nIm Laufe der weiteren Nacht schichtet auch im Norden die Bewölkung zu\nSCT/BKN ST/SC aus. Die Untergrenzen heben örtlich auf 1000-1500 FT\nAMSL an, bei Obergrenzen um FL060. Darüber ziehen auch hier SCT/BKN\nAC/CI in Schichten oberhalb von FL150 durch.\nDiese Verbesserung ist allerdings meist nicht von langer Dauer, es\nbilden sich in der zweiten Nachthälfte und am Morgen im gesamten\nVorhersagebereich gebietsweise SCT/BKN ST bei 600-800 FT AGL.\n\nSichtweite:\nVerbreitet 2-7 km, im Norden örtlich auch 1 km, von Süden allmählich\nauf 15-30 km verbessernd.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 00-04:\nAMSL  |  15 UTC  |  03 UTC  |\n 500FT | 250/15KT  09C | 230/25KT  08C |\n1000FT | 260/20KT  09C | 240/30KT  07C |\n1500FT | 270/25KT  09C | 250/40KT  06C |\n2000FT | 270/25KT  09C | 260/45KT  06C |\n3000FT | 270/30KT  08C | 260/35KT  05C |\n5000FT | 270/30KT  06C | 260/30KT  03C |\nFL100  | 270/35KT M02C | 260/35KT M02C |\n\nGAFOR-Gebiete 05-10:\nAMSL  |  15 UTC  |  03 UTC  |\n 500FT | 240/15KT  10C | 240/20KT  09C |\n1000FT | 240/25KT  09C | 240/25KT  08C |\n1500FT | 260/30KT  08C | 250/35KT  07C |\n2000FT | 270/35KT  08C | 260/35KT  06C |\n3000FT | 280/30KT  08C | 260/30KT  05C |\n5000FT | 280/25KT  06C | 270/30KT  01C |\nFL100  | 280/25KT  00C | 250/40KT M00C |\n\nTurbulenz:\nAnfangs vor allem über Niedersachsen mäßig unterhalb 2000 FT AGL. Im\nLaufe des Nachmittags weiter nordostwärts ausdehnend.\n\nVereisung:\nOberhalb der Nullgradgrenze in Wolken meist mäßig bis FL200, von\nSüdwesten allmählich nachlassend.\n\nNullgradgrenze:\nZwischen FL085 im Norden und FL100 im Süden. Ab der zweiten\nNachthälfte von Westen her zusätzlich noch zwischen FL055 und FL070\nnegative Temperaturen. Am Morgen und Vormittag über der Nordsee und\nSchleswig-Holstein auf FL065-FL075 absinkend.\n\nInversionen:\nGebietsweise zwischen 3000 FT AMSL und FL060, im Laufe der Nacht auf\n5000 FT AMSL bis FL070 anhebend.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nSchleswig  14.56 | 15.41 | 06.52 | 07.38\nHannover  15.07 | 15.48 | 06.44 | 07.26\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nLuftfahrtberatungszentrale Hamburg/NI",
+   "fullText": "466\nFBEU40 EDZH 151200\nDeutscher Wetterdienst\nFlugwetterübersicht Bereich Nord\ngültig vom 15.12.2026, 12.00 UTC bis 16.12.2026, 09.00 UTC\n\nVorhersagebereich: GAFOR-Gebiete 00 bis 10\n\nWetterlage und -entwicklung:\nDie wellende Kaltfront eines Islandtiefs erstreckt sich von\nSüdschweden über den Norden Schleswig-Holsteins nach Westen und\nverlagert sich langsam nordostwärts. Südlich dieser Front fließt in\neinem breiten Warmsektor mit einer südwestlichen Strömung sehr\nfeuchte, milde Luft in den Vorhersagebereich. Ab dem späten\nNachmittag gelangt die Luftmasse von Süden her zögerlich unter\nZwischenhocheinfluss.\n\nWettergeschehen:\nVerbreitet OVC ST/SC/AS/CI mit Untergrenzen in 300-700 FT AGL, im\nNorden teils auch bei 100-200 FT AGL, Obergrenzen oberhalb von FL245.\nDie Berge sind in Wolken. Aus dieser Bewölkung fällt immer wieder\nSprühregen.\n\nAb dem späten Nachmittag lässt der Niederschlag im Süden langsam nach\nund die Bewölkung geht in SCT/BKN SC mit Untergrenze bei 1000-2000 FT\nAMSL über, Obergrenzen um FL060. Darüber ziehen SCT/BKN AC/CI in\nSchichten oberhalb von FL150 durch. Diese Wetterbedingungen dehnen\nsich langsam weiter nordostwärts aus und erreichen in der ersten\nNachthälfte die südliche Deutsche Bucht und die Elbe, während\nnördlich davon die Untergrenzen langsam auf 500-900 FT AGL anheben.\n\nIm Laufe der weiteren Nacht schichtet auch im Norden die Bewölkung zu\nSCT/BKN ST/SC aus. Die Untergrenzen heben örtlich auf 1000-1500 FT\nAMSL an, bei Obergrenzen um FL060. Darüber ziehen auch hier SCT/BKN\nAC/CI in Schichten oberhalb von FL150 durch.\nDiese Verbesserung ist allerdings meist nicht von langer Dauer, es\nbilden sich in der zweiten Nachthälfte und am Morgen im gesamten\nVorhersagebereich gebietsweise SCT/BKN ST bei 600-800 FT AGL.\n\nSichtweite:\nVerbreitet 2-7 km, im Norden örtlich auch 1 km, von Süden allmählich\nauf 15-30 km verbessernd.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 00-04:\nAMSL  |  15 UTC  |  03 UTC  |\n 500FT | 250/15KT  09C | 230/25KT  08C |\n1000FT | 260/20KT  09C | 240/30KT  07C |\n1500FT | 270/25KT  09C | 250/40KT  06C |\n2000FT | 270/25KT  09C | 260/45KT  06C |\n3000FT | 270/30KT  08C | 260/35KT  05C |\n5000FT | 270/30KT  06C | 260/30KT  03C |\nFL100  | 270/35KT M02C | 260/35KT M02C |\n\nGAFOR-Gebiete 05-10:\nAMSL  |  15 UTC  |  03 UTC  |\n 500FT | 240/15KT  10C | 240/20KT  09C |\n1000FT | 240/25KT  09C | 240/25KT  08C |\n1500FT | 260/30KT  08C | 250/35KT  07C |\n2000FT | 270/35KT  08C | 260/35KT  06C |\n3000FT | 280/30KT  08C | 260/30KT  05C |\n5000FT | 280/25KT  06C | 270/30KT  01C |\nFL100  | 280/25KT  00C | 250/40KT M00C |\n\nTurbulenz:\nAnfangs vor allem über Niedersachsen mäßig unterhalb 2000 FT AGL. Im\nLaufe des Nachmittags weiter nordostwärts ausdehnend.\n\nVereisung:\nOberhalb der Nullgradgrenze in Wolken meist mäßig bis FL200, von\nSüdwesten allmählich nachlassend.\n\nNullgradgrenze:\nZwischen FL085 im Norden und FL100 im Süden. Ab der zweiten\nNachthälfte von Westen her zusätzlich noch zwischen FL055 und FL070\nnegative Temperaturen. Am Morgen und Vormittag über der Nordsee und\nSchleswig-Holstein auf FL065-FL075 absinkend.\n\nInversionen:\nGebietsweise zwischen 3000 FT AMSL und FL060, im Laufe der Nacht auf\n5000 FT AMSL bis FL070 anhebend.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nSchleswig  14.56 | 15.41 | 06.52 | 07.38\nHannover  15.07 | 15.48 | 06.44 | 07.26\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nLuftfahrtberatungszentrale Hamburg/NI"
   },
   "EDZM": {
-   "bulletin": "FBEU40 EDZM 141200",
+   "bulletin": "FBEU40 EDZM 151200",
    "bereich": "Süd",
    "office": "EDZM",
    "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/luftsportberichte/fbeu40_edzm_node.html",
-   "issued": "2026-12-14T12:00:00.000Z",
-   "validFrom": "2026-12-14T12:00:00.000Z",
-   "validTo": "2026-12-15T09:00:00.000Z",
+   "issued": "2026-12-15T12:00:00.000Z",
+   "validFrom": "2026-12-15T12:00:00.000Z",
+   "validTo": "2026-12-16T09:00:00.000Z",
    "areas": [
     "54",
     "55",
@@ -1519,9 +1498,9 @@
     "83",
     "84"
    ],
-   "fetched": "2026-12-14T14:38:39.647Z",
-   "text": "Wetterlage und -entwicklung:\nDie Warmfront eines Islandtiefs liegt mit Nord-Süd Ausrichtung über\nSüddeutschland und zieht am Dienstag allmählich ostwärts ab. Damit\neinhergehend wird bei nordwestlicher Höhenströmung eine hochreichend\nfeuchte und stabile Warmluftmasse herangeführt. Am Dienstag\nrückseitig der Front beginnender Hochdruckeinfluss.\n\nWettergeschehen:\nAktuell und am Nachmittag verbreitet OVC NS/AS mit Obergrenze\noberhalb FL245. Untergrenzen nördlich der Donau verbreitet im Bereich\n1500-2500 FT AMSL, daraus ergebend je nach Geländehöhe zwischen 500\nund 1500 FT AGL, im Bereich der Fränkischen Alb nur wenige 100 FT\nAGL, auf der Schwäbischen Alb und in den östlichen Mittelgebirgen\nBerge in Wolken.\nSüdlich der Donau etwas höhere Wolken mit 2500 bis 3500 FT AMSL.\nDaraus ergeben sich von der Donau bis zum Alpenvorland Höhen zwischen\n1000 und 1500 FT AGL, sowie im Alpenvorland und in den Alpen Höhen\nzwischen 500 und 1000 FT AGL. Höhere Hügellagen und Alpen oberhalb\n2500 FT AMSL in Wolken verborgen.\nNur im Bereich des Bodensees BKN/OVC NS/AS mit Untergrenzen im\nBereich 3000 bis 4500 FT AMSL, nur zeitweise bis 2000 FT (1000 FT\nAGL) absinkend. Mit Ausnahme des Bodensees verbreitet leichter bis\nmäßiger RADZ, oberhalb 2500 FT AMSL mäßiger SN.\n\nIn der ersten Nachthälfte Obergrenze weiterhin oberhalb FL245 bei\nabsinkenden Untergrenzen des BKN/OVC NS/AS. Nördlich der Donau\nzwischen 1000 FT im nördlichen Franken und 2500 FT in Richtung\nwestliche Donauniederung. Daraus ergebend meist unter 500 FT AGL,\nhöhere Lagen weiterhin in Wolken. Südlich einer Linie Schwäbisch Hall\n- Landshut Werte zwischen 3000 FT AMSL im Osten und 4500 FT AMSL im\nBodenseeraum. Außerhalb des Bodenseeraumes weiterhin verbreitet\nleichter bis mäßiger RADZ, im Bereich des Bayerischen Walds oberhalb\nvon 3000 FT AMSL und der Alpen oberhalb von 3500 bis 4500 FT AMSL als\nSN fallend.\n\nIn der zweiten Nachthälfte bis zum Dienstagvormittag beginnendes\nAusschichten der Bewölkung von Westen her, bei jedoch\nzurückbleibendem tiefen BKN/OVC ST mit Obergrenze zwischen 4000 und\n5000 FT AMSL, sowie Untergrenzen im Bereich nördlich der Donau\nzwischen 1000 FT im nördlichen Franken und 3000 FT AMSL in bis zu\neiner Linie Stuttgart - München. Daraus ergebend meist unter 500 FT\nAGL, höhere Lagen in Wolken. Südlich der besagten Linie Stuttgart -\nMünchen Untergrenze zwischen 4000 FT AMSL im Osten und Richtung 5000\nFT AMSL Richtung Westen. Im Bereich des Bodenseeraums bis zur\nwestlichen Schwäbischen Alb BKN, vereinzelt SCT, AS mit Obergrenze\nOberhalb FL245 und Untergrenzen zwischen FL060 und FL070, am Dienstag\nim Laufe des Vormittages teils in diesem Gebiet auflockernd.\nNiederschlag über die besagte zweite Nachthälfte ebenfalls von Westen\nher nachlassend. Meist als leichter bis mäßiger RADZ, im\nÜbergangsbereich eher leichter bis mäßiger DZ. In den Alpen durch\nansteigende Schneefallgrenze ebenfalls in RADZ übergehend.\n\nSichtweite:\nVerbreitet zwischen 10 und 30 km. Im mäßigen RADZ zwischen 5 und 10\nkm. In der Nacht unter absinkenden Wolkenuntergrenzen zwischen 5 und\n10 km, im mäßigen RADZ zwischen 3 und 8 km. Im DZ ebenfalls 3 bis 8\nkm.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 54 - 58, 63, 64:\nAMSL  |  15 UTC  |  06 UTC  |\n1500FT | 280/20KT  05C | 260/15KT  05C |\n2000FT | 290/20KT  04C | 260/15KT  04C |\n3000FT | 300/30KT  01C | 290/25KT  04C |\n5000FT | 300/30KT M03C | 300/30KT  02C |\nFL100  | 330/30KT M07C | 330/30KT  00C |\n\nGAFOR-Gebiete 62, 71 - 84:\nAMSL  |  15 UTC  |  06 UTC  |\n2000FT | 270/20KT  04C | 250/20KT  04C |\n3000FT | 280/30KT  01C | 290/30KT  04C |\n5000FT | 290/35KT M03C | 290/25KT  02C |\nFL100  | 320/25KT M09C | 350/30KT M02C |\n\nTurbulenz:\nHeute tagsüber über den Kammlagen der Mittelgebirge mäßige Turbulenz\nbis FL060, über den Alpen bis FL140. In der Nacht und am Dienstag\nkeine signifikante Turbulenz mehr.\n\nVereisung:\nHeute tagsüber und in der Nacht zum Dienstag starke Vereisung 3500 FT\nAMSL bis FL180, darüber noch mäßige Vereisung bis oberhalb FL245.\nAm Dienstag am Vormittag von den Bayerischen Voralpen über das\nSüdbayerische Hügelland bis zum Bayerwald noch starke Vereisung 5000\nFT AMSL bis FL150, darüber noch leichte Vereisung bis oberhalb FL245.\nVon Unterfranken bis zur östlichen Donauniederung allenfalls noch\nmäßige Vereisung FL130/300.\n\nNullgradgrenze:\nAktuell im Bereich 3500 FT AMSL im Osten bis 4500FT AMSL über\nSchwaben. Von Westen her ansteigend auf bis Mitternacht FL080 im\nWesten und 4000 FT AMSL - 5000 FT AMSL im Osten. Bis 09 UTC am\nDienstag weiter ansteigend auf verbreitet FL090 bis FL100\n\nInversionen:\nHeute tagsüber und in der Nacht keine wetterwirksame Sperrschicht. Am\nDienstag im Tagesverlauf von Südwesten her Ausbildung einer\nAbsinkinversion zwischen 3000 und 4000 FT AMSL.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nNürnberg  15.16 | 15.53 | 06.26 | 07.05\nMünchen  15.18 | 15.55 | 06.20 | 06.57\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nRegionale Wetterberatung Süd, LBZ München/jb/kü",
-   "fullText": "257\nFBEU40 EDZM 141200\nDeutscher Wetterdienst\nFlugwetterübersicht Bereich Süd\ngültig vom 14.12.2026, 12.00 UTC bis 15.12.2026, 09.00 UTC\n\nVorhersagebereich: GAFOR-Gebiete 54 - 58, 62 - 64, 71 - 76, 81 - 84\n\nWetterlage und -entwicklung:\nDie Warmfront eines Islandtiefs liegt mit Nord-Süd Ausrichtung über\nSüddeutschland und zieht am Dienstag allmählich ostwärts ab. Damit\neinhergehend wird bei nordwestlicher Höhenströmung eine hochreichend\nfeuchte und stabile Warmluftmasse herangeführt. Am Dienstag\nrückseitig der Front beginnender Hochdruckeinfluss.\n\nWettergeschehen:\nAktuell und am Nachmittag verbreitet OVC NS/AS mit Obergrenze\noberhalb FL245. Untergrenzen nördlich der Donau verbreitet im Bereich\n1500-2500 FT AMSL, daraus ergebend je nach Geländehöhe zwischen 500\nund 1500 FT AGL, im Bereich der Fränkischen Alb nur wenige 100 FT\nAGL, auf der Schwäbischen Alb und in den östlichen Mittelgebirgen\nBerge in Wolken.\nSüdlich der Donau etwas höhere Wolken mit 2500 bis 3500 FT AMSL.\nDaraus ergeben sich von der Donau bis zum Alpenvorland Höhen zwischen\n1000 und 1500 FT AGL, sowie im Alpenvorland und in den Alpen Höhen\nzwischen 500 und 1000 FT AGL. Höhere Hügellagen und Alpen oberhalb\n2500 FT AMSL in Wolken verborgen.\nNur im Bereich des Bodensees BKN/OVC NS/AS mit Untergrenzen im\nBereich 3000 bis 4500 FT AMSL, nur zeitweise bis 2000 FT (1000 FT\nAGL) absinkend. Mit Ausnahme des Bodensees verbreitet leichter bis\nmäßiger RADZ, oberhalb 2500 FT AMSL mäßiger SN.\n\nIn der ersten Nachthälfte Obergrenze weiterhin oberhalb FL245 bei\nabsinkenden Untergrenzen des BKN/OVC NS/AS. Nördlich der Donau\nzwischen 1000 FT im nördlichen Franken und 2500 FT in Richtung\nwestliche Donauniederung. Daraus ergebend meist unter 500 FT AGL,\nhöhere Lagen weiterhin in Wolken. Südlich einer Linie Schwäbisch Hall\n- Landshut Werte zwischen 3000 FT AMSL im Osten und 4500 FT AMSL im\nBodenseeraum. Außerhalb des Bodenseeraumes weiterhin verbreitet\nleichter bis mäßiger RADZ, im Bereich des Bayerischen Walds oberhalb\nvon 3000 FT AMSL und der Alpen oberhalb von 3500 bis 4500 FT AMSL als\nSN fallend.\n\nIn der zweiten Nachthälfte bis zum Dienstagvormittag beginnendes\nAusschichten der Bewölkung von Westen her, bei jedoch\nzurückbleibendem tiefen BKN/OVC ST mit Obergrenze zwischen 4000 und\n5000 FT AMSL, sowie Untergrenzen im Bereich nördlich der Donau\nzwischen 1000 FT im nördlichen Franken und 3000 FT AMSL in bis zu\neiner Linie Stuttgart - München. Daraus ergebend meist unter 500 FT\nAGL, höhere Lagen in Wolken. Südlich der besagten Linie Stuttgart -\nMünchen Untergrenze zwischen 4000 FT AMSL im Osten und Richtung 5000\nFT AMSL Richtung Westen. Im Bereich des Bodenseeraums bis zur\nwestlichen Schwäbischen Alb BKN, vereinzelt SCT, AS mit Obergrenze\nOberhalb FL245 und Untergrenzen zwischen FL060 und FL070, am Dienstag\nim Laufe des Vormittages teils in diesem Gebiet auflockernd.\nNiederschlag über die besagte zweite Nachthälfte ebenfalls von Westen\nher nachlassend. Meist als leichter bis mäßiger RADZ, im\nÜbergangsbereich eher leichter bis mäßiger DZ. In den Alpen durch\nansteigende Schneefallgrenze ebenfalls in RADZ übergehend.\n\nSichtweite:\nVerbreitet zwischen 10 und 30 km. Im mäßigen RADZ zwischen 5 und 10\nkm. In der Nacht unter absinkenden Wolkenuntergrenzen zwischen 5 und\n10 km, im mäßigen RADZ zwischen 3 und 8 km. Im DZ ebenfalls 3 bis 8\nkm.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 54 - 58, 63, 64:\nAMSL  |  15 UTC  |  06 UTC  |\n1500FT | 280/20KT  05C | 260/15KT  05C |\n2000FT | 290/20KT  04C | 260/15KT  04C |\n3000FT | 300/30KT  01C | 290/25KT  04C |\n5000FT | 300/30KT M03C | 300/30KT  02C |\nFL100  | 330/30KT M07C | 330/30KT  00C |\n\nGAFOR-Gebiete 62, 71 - 84:\nAMSL  |  15 UTC  |  06 UTC  |\n2000FT | 270/20KT  04C | 250/20KT  04C |\n3000FT | 280/30KT  01C | 290/30KT  04C |\n5000FT | 290/35KT M03C | 290/25KT  02C |\nFL100  | 320/25KT M09C | 350/30KT M02C |\n\nTurbulenz:\nHeute tagsüber über den Kammlagen der Mittelgebirge mäßige Turbulenz\nbis FL060, über den Alpen bis FL140. In der Nacht und am Dienstag\nkeine signifikante Turbulenz mehr.\n\nVereisung:\nHeute tagsüber und in der Nacht zum Dienstag starke Vereisung 3500 FT\nAMSL bis FL180, darüber noch mäßige Vereisung bis oberhalb FL245.\nAm Dienstag am Vormittag von den Bayerischen Voralpen über das\nSüdbayerische Hügelland bis zum Bayerwald noch starke Vereisung 5000\nFT AMSL bis FL150, darüber noch leichte Vereisung bis oberhalb FL245.\nVon Unterfranken bis zur östlichen Donauniederung allenfalls noch\nmäßige Vereisung FL130/300.\n\nNullgradgrenze:\nAktuell im Bereich 3500 FT AMSL im Osten bis 4500FT AMSL über\nSchwaben. Von Westen her ansteigend auf bis Mitternacht FL080 im\nWesten und 4000 FT AMSL - 5000 FT AMSL im Osten. Bis 09 UTC am\nDienstag weiter ansteigend auf verbreitet FL090 bis FL100\n\nInversionen:\nHeute tagsüber und in der Nacht keine wetterwirksame Sperrschicht. Am\nDienstag im Tagesverlauf von Südwesten her Ausbildung einer\nAbsinkinversion zwischen 3000 und 4000 FT AMSL.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nNürnberg  15.16 | 15.53 | 06.26 | 07.05\nMünchen  15.18 | 15.55 | 06.20 | 06.57\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nRegionale Wetterberatung Süd, LBZ München/jb/kü"
+   "fetched": "2026-12-15T11:44:11.937Z",
+   "text": "Wetterlage und -entwicklung:\nWährend über dem Osten die letzten Reste einer Warmfront abziehen,\nmacht sich von Südwesten Zwischenhocheinfluss bemerkbar und die\nLuftmasse trocknet etwas ab. Nur im Norden und Nordosten Bayerns\nbleibt die Luft in den unteren Schichten feucht. Kommende Nacht\nbildet sich von Süden ausgehend eine feucht-kalte Grundschicht aus,\ndie sich bis Mittwochmittag hält.\n\nWettergeschehen:\nNördlich etwa einer Linie Schwäbisch-Hall - Regensburg - Passau zeigt\nsich SC/TBKN SC/ST mit Untergrenzen um 2500-3500 FT AMSL, darüber\nnoch SCT/BKN AC/AS-Felder oberhalb FL140-160 bis FL200. Die\nSC/ST-Bewölkung ist im Westen flach, nach Osten hin aber steigt die\nObergrenze deutlich an, entlang der bayerisch-tschechischen Grenze\nbis auf FL090-110. Dort fällt gebietsweise leichter bis mäßige,\nmitunter auch starke Sprühregen aus. Südwestlich der genannten Linie\nist die SC-bewölkung bereits verbreitet aufgelockert und zeigt nur\nvereinzelt noch FEW SC-Felder bei 3500-4500 FT AMSL. Dort ziehen\ndarüber lockere AC-Felder bei FL130.\n\nIm weiteren Nachmittagsverlauf setzen sich die Auflockerungen nur\nnoch wenig nach Norden fort. Gleichzeitig ziehen aus Westen nochmals\ndichtere AC-Felder bei FL100, darüber noch CI-Felder oberhalb FL200\nostwärts. Im Bereich vom nördlichen Franken über die Oberpfalz bis\nzum Bayerischen Wald bleibt es bei dichter ST-Bewölkung mit örtlichem\nSprühregen.\n\nAm Abend ist es von Oberschwaben bis nach Oberbayern meist gering\nbewölkt und es bilden sich rasch erste Nebelfelder. Im Laufe der\nNacht muss von der Schwäbischen Alb bis nach Niederbayern mit dichtem\nNebel gerechnet werden, der vereinzelt auch gefrierend sein kann. In\nden Alpentälern bildet sich nur vereinzelt Nebel.\nVom Kocher-Jagst-Gebiet bis zum Bayerischen Wald und nördlich davon\nlockert die ST/SC-Bewölkung nur langsam von Süden her auf; sobald die\nBewölkung aber aufgelockert, bildet sich rasch Nebel. Die Obergrenzen\nder ST/SC-Bewölkung sinkt langsam ab, ab Mitternacht im Hofer Land\noft auf 3500-4000 FT AMSL. Im Stau der nördlichen und östlichen\nMittelgebirge hält sich aber verbreitet BKN ST/SC, dessen Basis auf\n2000-3000 FT AMSL anhebt.\n\nBis Berichtsende ändert sich am Mittwoch nur wenig. Die\nAuflockerungen und damit der Nebel haben sich bis etwa einer Linie\nWürzburg - Weiden fortgesetzt: südlich davon Nebel (südlich der Donau\nörtlich gefrierend) unterhalb etwa 2500 FT AMSL, nördlich der Linie\nBKN ST/SC um 2000 FT AMSL, Obergrenze um 3000 FT AMSL.\n\nSichtweite:\nIm Südwesten 30-50 km, im Nordosten auf 10-20 km. In den östlichen\nMittelgebirgen im Sprühregen oft auf 1-3 km reduziert. Nachts bei\nNebelbildung auf unter 1 km absinkend, Richtung Alpen meist nur\nstellenweise dichte Nebelfelder mit Sichten von unter 1 bis 3 km.\nUnterm ST im Norden Rückgang auf 5-10 km, örtlich Dunst mit 2 bis 5\nkm.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 54 - 58, 63, 64:\nAMSL  |  15 UTC  |  06 UTC  |\n1500FT | 240/10KT  07C | 190/05KT  06C |\n2000FT | 250/10KT  07C | 200/05KT  06C |\n3000FT | 280/10KT  05C | 250/10KT  04C |\n5000FT | 290/10KT  05C | 250/20KT  05C |\nFL100  | 300/20KT  02C | 240/25KT  01C |\n\nGAFOR-Gebiete 62, 71 - 84:\nAMSL  |  15 UTC  |  06 UTC  |\n2000FT | 250/05KT  07C | 230/05KT  03C |\n3000FT | 300/10KT  05C | 210/05KT  07C |\n5000FT | 280/15KT  04C | 240/15KT  08C |\nFL100  | 320/20KT  01C | 250/25KT  01C |\n\nTurbulenz:\nEs wird keine mäßige oder starke Turbulenz erwartet.\n\nVereisung:\nEs wird keine mäßige oder starke Vereisung erwartet.\n\nNullgradgrenze:\nZwischen FL090 im Hofer Land und bei FL105-110 am Bodensee. Nachts im\nSüden stellenweise bodennah negative Temperaturen.\n\nInversionen:\nVon Westen her Bildung einer Absinkinversion zwischen 5000 und 6000\nFT AMSL, kommende Nacht weiter auf etwa 3000 FT AMSL absinkend.\nDarunter vor allem im Südwesten ab dem Abend Bildung einer markanten\nBodeninversion.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nNürnberg  15.16 | 15.54 | 06.28 | 07.06\nMünchen  15.18 | 15.54 | 06.22 | 06.57\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nLuftfahrtberatungszentrale München/pk",
+   "fullText": "843\nFBEU40 EDZM 151200\nDeutscher Wetterdienst\nFlugwetterübersicht Bereich Süd\ngültig vom 15.12.2026, 12.00 UTC bis 16.12.2026, 09.00 UTC\n\nVorhersagebereich: GAFOR-Gebiete 54 - 58, 62 - 64, 71 - 76, 81 - 84\n\nWetterlage und -entwicklung:\nWährend über dem Osten die letzten Reste einer Warmfront abziehen,\nmacht sich von Südwesten Zwischenhocheinfluss bemerkbar und die\nLuftmasse trocknet etwas ab. Nur im Norden und Nordosten Bayerns\nbleibt die Luft in den unteren Schichten feucht. Kommende Nacht\nbildet sich von Süden ausgehend eine feucht-kalte Grundschicht aus,\ndie sich bis Mittwochmittag hält.\n\nWettergeschehen:\nNördlich etwa einer Linie Schwäbisch-Hall - Regensburg - Passau zeigt\nsich SC/TBKN SC/ST mit Untergrenzen um 2500-3500 FT AMSL, darüber\nnoch SCT/BKN AC/AS-Felder oberhalb FL140-160 bis FL200. Die\nSC/ST-Bewölkung ist im Westen flach, nach Osten hin aber steigt die\nObergrenze deutlich an, entlang der bayerisch-tschechischen Grenze\nbis auf FL090-110. Dort fällt gebietsweise leichter bis mäßige,\nmitunter auch starke Sprühregen aus. Südwestlich der genannten Linie\nist die SC-bewölkung bereits verbreitet aufgelockert und zeigt nur\nvereinzelt noch FEW SC-Felder bei 3500-4500 FT AMSL. Dort ziehen\ndarüber lockere AC-Felder bei FL130.\n\nIm weiteren Nachmittagsverlauf setzen sich die Auflockerungen nur\nnoch wenig nach Norden fort. Gleichzeitig ziehen aus Westen nochmals\ndichtere AC-Felder bei FL100, darüber noch CI-Felder oberhalb FL200\nostwärts. Im Bereich vom nördlichen Franken über die Oberpfalz bis\nzum Bayerischen Wald bleibt es bei dichter ST-Bewölkung mit örtlichem\nSprühregen.\n\nAm Abend ist es von Oberschwaben bis nach Oberbayern meist gering\nbewölkt und es bilden sich rasch erste Nebelfelder. Im Laufe der\nNacht muss von der Schwäbischen Alb bis nach Niederbayern mit dichtem\nNebel gerechnet werden, der vereinzelt auch gefrierend sein kann. In\nden Alpentälern bildet sich nur vereinzelt Nebel.\nVom Kocher-Jagst-Gebiet bis zum Bayerischen Wald und nördlich davon\nlockert die ST/SC-Bewölkung nur langsam von Süden her auf; sobald die\nBewölkung aber aufgelockert, bildet sich rasch Nebel. Die Obergrenzen\nder ST/SC-Bewölkung sinkt langsam ab, ab Mitternacht im Hofer Land\noft auf 3500-4000 FT AMSL. Im Stau der nördlichen und östlichen\nMittelgebirge hält sich aber verbreitet BKN ST/SC, dessen Basis auf\n2000-3000 FT AMSL anhebt.\n\nBis Berichtsende ändert sich am Mittwoch nur wenig. Die\nAuflockerungen und damit der Nebel haben sich bis etwa einer Linie\nWürzburg - Weiden fortgesetzt: südlich davon Nebel (südlich der Donau\nörtlich gefrierend) unterhalb etwa 2500 FT AMSL, nördlich der Linie\nBKN ST/SC um 2000 FT AMSL, Obergrenze um 3000 FT AMSL.\n\nSichtweite:\nIm Südwesten 30-50 km, im Nordosten auf 10-20 km. In den östlichen\nMittelgebirgen im Sprühregen oft auf 1-3 km reduziert. Nachts bei\nNebelbildung auf unter 1 km absinkend, Richtung Alpen meist nur\nstellenweise dichte Nebelfelder mit Sichten von unter 1 bis 3 km.\nUnterm ST im Norden Rückgang auf 5-10 km, örtlich Dunst mit 2 bis 5\nkm.\n\nHöhenwind und -temperatur:\nGAFOR-Gebiete 54 - 58, 63, 64:\nAMSL  |  15 UTC  |  06 UTC  |\n1500FT | 240/10KT  07C | 190/05KT  06C |\n2000FT | 250/10KT  07C | 200/05KT  06C |\n3000FT | 280/10KT  05C | 250/10KT  04C |\n5000FT | 290/10KT  05C | 250/20KT  05C |\nFL100  | 300/20KT  02C | 240/25KT  01C |\n\nGAFOR-Gebiete 62, 71 - 84:\nAMSL  |  15 UTC  |  06 UTC  |\n2000FT | 250/05KT  07C | 230/05KT  03C |\n3000FT | 300/10KT  05C | 210/05KT  07C |\n5000FT | 280/15KT  04C | 240/15KT  08C |\nFL100  | 320/20KT  01C | 250/25KT  01C |\n\nTurbulenz:\nEs wird keine mäßige oder starke Turbulenz erwartet.\n\nVereisung:\nEs wird keine mäßige oder starke Vereisung erwartet.\n\nNullgradgrenze:\nZwischen FL090 im Hofer Land und bei FL105-110 am Bodensee. Nachts im\nSüden stellenweise bodennah negative Temperaturen.\n\nInversionen:\nVon Westen her Bildung einer Absinkinversion zwischen 5000 und 6000\nFT AMSL, kommende Nacht weiter auf etwa 3000 FT AMSL absinkend.\nDarunter vor allem im Südwesten ab dem Abend Bildung einer markanten\nBodeninversion.\n\nZeiten in UTC: SU   |  BDE  |  BDA  |  SA\n  heute  |  morgen\nNürnberg  15.16 | 15.54 | 06.28 | 07.06\nMünchen  15.18 | 15.54 | 06.22 | 06.57\nBDA/BDE = Anfang/Ende Bürgerliche Dämmerung\nSA/SU   = Sonnenauf/untergang\n\nDie nächste planmäßige Aktualisierung erfolgt um 17.00 UTC\n\nLuftfahrtberatungszentrale München/pk"
   }
  },
  "balloon": {
@@ -1537,7 +1516,7 @@
     "lon": 9.47,
     "elevFt": 520
    },
-   "fetched": "2026-12-14T14:39:10.734Z",
+   "fetched": "2026-12-15T11:44:18.406Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/10.json"
@@ -1554,7 +1533,7 @@
     "lon": 12.15,
     "elevFt": 70
    },
-   "fetched": "2026-12-14T14:39:11.123Z",
+   "fetched": "2026-12-15T11:44:18.994Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/11.json"
@@ -1571,7 +1550,7 @@
     "lon": 13.38,
     "elevFt": 0
    },
-   "fetched": "2026-12-14T14:39:11.415Z",
+   "fetched": "2026-12-15T11:44:19.606Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/12.json"
@@ -1588,7 +1567,7 @@
     "lon": 11.83,
     "elevFt": 180
    },
-   "fetched": "2026-12-14T14:39:11.731Z",
+   "fetched": "2026-12-15T11:44:20.201Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/13.json"
@@ -1605,7 +1584,7 @@
     "lon": 13.08,
     "elevFt": 250
    },
-   "fetched": "2026-12-14T14:39:12.168Z",
+   "fetched": "2026-12-15T11:44:20.817Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/14.json"
@@ -1622,7 +1601,7 @@
     "lon": 11.85,
     "elevFt": 110
    },
-   "fetched": "2026-12-14T14:39:12.495Z",
+   "fetched": "2026-12-15T11:44:21.418Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/15.json"
@@ -1639,7 +1618,7 @@
     "lon": 13.05,
     "elevFt": 260
    },
-   "fetched": "2026-12-14T14:39:12.899Z",
+   "fetched": "2026-12-15T11:44:22.010Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/16.json"
@@ -1656,7 +1635,7 @@
     "lon": 13.05,
     "elevFt": 140
    },
-   "fetched": "2026-12-14T14:39:13.205Z",
+   "fetched": "2026-12-15T11:44:22.607Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/17.json"
@@ -1673,7 +1652,7 @@
     "lon": 13.9,
     "elevFt": 240
    },
-   "fetched": "2026-12-14T14:39:13.549Z",
+   "fetched": "2026-12-15T11:44:23.219Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/18.json"
@@ -1690,7 +1669,7 @@
     "lon": 13.9,
     "elevFt": 170
    },
-   "fetched": "2026-12-14T14:39:13.864Z",
+   "fetched": "2026-12-15T11:44:23.825Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/19.json"
@@ -1707,7 +1686,7 @@
     "lon": 11.23,
     "elevFt": 470
    },
-   "fetched": "2026-12-14T14:39:14.215Z",
+   "fetched": "2026-12-15T11:44:24.245Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/20.json"
@@ -1716,7 +1695,7 @@
    "id": "21",
    "name": "Harz",
    "refAltFt": 2300,
-   "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/gebietsvorhersagen_ballonsport/node_21.html",
+   "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/gebietsvorhersagen_ballonsport/node_21",
    "title": "Gebietsvorhersagen für Ballonsport",
    "station": {
     "name": "Braunlage",
@@ -1724,7 +1703,7 @@
     "lon": 10.62,
     "elevFt": 2540
    },
-   "fetched": "2026-12-14T14:39:40.105Z",
+   "fetched": "2026-12-15T11:44:24.844Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/21.json"
@@ -1741,7 +1720,7 @@
     "lon": 12.35,
     "elevFt": 330
    },
-   "fetched": "2026-12-14T14:39:40.545Z",
+   "fetched": "2026-12-15T11:44:25.266Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/22.json"
@@ -1758,7 +1737,7 @@
     "lon": 14,
     "elevFt": 330
    },
-   "fetched": "2026-12-14T14:39:40.943Z",
+   "fetched": "2026-12-15T11:44:25.877Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/23.json"
@@ -1775,7 +1754,7 @@
     "lon": 11.13,
     "elevFt": 480
    },
-   "fetched": "2026-12-14T14:39:41.349Z",
+   "fetched": "2026-12-15T11:44:26.260Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/24.json"
@@ -1792,7 +1771,7 @@
     "lon": 12.8,
     "elevFt": 710
    },
-   "fetched": "2026-12-14T14:39:41.770Z",
+   "fetched": "2026-12-15T11:44:26.676Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/25.json"
@@ -1809,7 +1788,7 @@
     "lon": 14.43,
     "elevFt": 660
    },
-   "fetched": "2026-12-14T14:39:42.254Z",
+   "fetched": "2026-12-15T11:44:27.242Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/26.json"
@@ -1826,7 +1805,7 @@
     "lon": 10.93,
     "elevFt": 1680
    },
-   "fetched": "2026-12-14T14:39:42.654Z",
+   "fetched": "2026-12-15T11:44:27.834Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/27.json"
@@ -1843,7 +1822,7 @@
     "lon": 13.17,
     "elevFt": 2210
    },
-   "fetched": "2026-12-14T14:39:43.069Z",
+   "fetched": "2026-12-15T11:44:28.265Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/28.json"
@@ -1860,7 +1839,7 @@
     "lon": 6.57,
     "elevFt": 130
    },
-   "fetched": "2026-12-14T14:39:43.502Z",
+   "fetched": "2026-12-15T11:44:28.685Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/31.json"
@@ -1877,7 +1856,7 @@
     "lon": 7.63,
     "elevFt": 200
    },
-   "fetched": "2026-12-14T14:39:43.780Z",
+   "fetched": "2026-12-15T11:44:29.134Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/32.json"
@@ -1894,7 +1873,7 @@
     "lon": 7.47,
     "elevFt": 310
    },
-   "fetched": "2026-12-14T14:39:44.070Z",
+   "fetched": "2026-12-15T11:44:29.533Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/33.json"
@@ -1911,7 +1890,7 @@
     "lon": 6.77,
     "elevFt": 320
    },
-   "fetched": "2026-12-14T14:40:02.712Z",
+   "fetched": "2026-12-15T11:44:29.944Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/34.json"
@@ -1920,7 +1899,7 @@
    "id": "35",
    "name": "Bergisches Land",
    "refAltFt": 1400,
-   "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/gebietsvorhersagen_ballonsport/node_35.html",
+   "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/gebietsvorhersagen_ballonsport/node_35",
    "title": "Gebietsvorhersagen für Ballonsport",
    "station": {
     "name": "Gummersbach",
@@ -1928,7 +1907,7 @@
     "lon": 7.57,
     "elevFt": 860
    },
-   "fetched": "2026-12-14T14:40:28.554Z",
+   "fetched": "2026-12-15T11:44:30.525Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/35.json"
@@ -1945,7 +1924,7 @@
     "lon": 8.28,
     "elevFt": 1750
    },
-   "fetched": "2026-12-14T14:40:28.964Z",
+   "fetched": "2026-12-15T11:44:30.958Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/36.json"
@@ -1962,7 +1941,7 @@
     "lon": 6.67,
     "elevFt": 1500
    },
-   "fetched": "2026-12-14T14:40:29.361Z",
+   "fetched": "2026-12-15T11:44:31.565Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/37.json"
@@ -1979,7 +1958,7 @@
     "lon": 7.38,
     "elevFt": 460
    },
-   "fetched": "2026-12-14T14:40:29.756Z",
+   "fetched": "2026-12-15T11:44:31.951Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/38.json"
@@ -1996,7 +1975,7 @@
     "lon": 7.95,
     "elevFt": 1500
    },
-   "fetched": "2026-12-14T14:40:30.094Z",
+   "fetched": "2026-12-15T11:44:32.366Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/39.json"
@@ -2013,7 +1992,7 @@
     "lon": 7.27,
     "elevFt": 1390
    },
-   "fetched": "2026-12-14T14:40:30.411Z",
+   "fetched": "2026-12-15T11:44:32.765Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/41.json"
@@ -2030,7 +2009,7 @@
     "lon": 8.25,
     "elevFt": 870
    },
-   "fetched": "2026-12-14T14:40:30.718Z",
+   "fetched": "2026-12-15T11:44:33.354Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/42.json"
@@ -2047,7 +2026,7 @@
     "lon": 9.27,
     "elevFt": 980
    },
-   "fetched": "2026-12-14T14:40:31.034Z",
+   "fetched": "2026-12-15T11:44:33.789Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/43.json"
@@ -2064,7 +2043,7 @@
     "lon": 7.77,
     "elevFt": 980
    },
-   "fetched": "2026-12-14T14:40:31.437Z",
+   "fetched": "2026-12-15T11:44:34.220Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/44.json"
@@ -2081,7 +2060,7 @@
     "lon": 8.77,
     "elevFt": 430
    },
-   "fetched": "2026-12-14T14:40:31.738Z",
+   "fetched": "2026-12-15T11:44:34.640Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/45.json"
@@ -2098,7 +2077,7 @@
     "lon": 8.97,
     "elevFt": 950
    },
-   "fetched": "2026-12-14T14:40:32.162Z",
+   "fetched": "2026-12-15T11:44:35.239Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/46.json"
@@ -2115,7 +2094,7 @@
     "lon": 9.92,
     "elevFt": 2210
    },
-   "fetched": "2026-12-14T14:40:32.486Z",
+   "fetched": "2026-12-15T11:44:35.621Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/47.json"
@@ -2132,7 +2111,7 @@
     "lon": 7.6,
     "elevFt": 660
    },
-   "fetched": "2026-12-14T14:40:32.880Z",
+   "fetched": "2026-12-15T11:44:36.051Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/50.json"
@@ -2149,7 +2128,7 @@
     "lon": 8.37,
     "elevFt": 320
    },
-   "fetched": "2026-12-14T14:40:33.291Z",
+   "fetched": "2026-12-15T11:44:36.471Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/51.json"
@@ -2166,7 +2145,7 @@
     "lon": 8.88,
     "elevFt": 670
    },
-   "fetched": "2026-12-14T14:40:33.609Z",
+   "fetched": "2026-12-15T11:44:36.889Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/52.json"
@@ -2183,7 +2162,7 @@
     "lon": 9.13,
     "elevFt": 810
    },
-   "fetched": "2026-12-14T14:40:34.018Z",
+   "fetched": "2026-12-15T11:44:37.337Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/53.json"
@@ -2200,7 +2179,7 @@
     "lon": 10.23,
     "elevFt": 880
    },
-   "fetched": "2026-12-14T14:40:34.368Z",
+   "fetched": "2026-12-15T11:44:37.935Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/54.json"
@@ -2217,7 +2196,7 @@
     "lon": 9.75,
     "elevFt": 1270
    },
-   "fetched": "2026-12-14T14:40:34.665Z",
+   "fetched": "2026-12-15T11:44:38.373Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/55.json"
@@ -2234,7 +2213,7 @@
     "lon": 11,
     "elevFt": 980
    },
-   "fetched": "2026-12-14T14:40:34.993Z",
+   "fetched": "2026-12-15T11:44:38.782Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/56.json"
@@ -2251,7 +2230,7 @@
     "lon": 11.57,
     "elevFt": 1630
    },
-   "fetched": "2026-12-14T14:40:35.351Z",
+   "fetched": "2026-12-15T11:44:39.192Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/57.json"
@@ -2268,7 +2247,7 @@
     "lon": 11.73,
     "elevFt": 1970
    },
-   "fetched": "2026-12-14T14:40:35.666Z",
+   "fetched": "2026-12-15T11:44:39.604Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/58.json"
@@ -2285,7 +2264,7 @@
     "lon": 8.42,
     "elevFt": 2200
    },
-   "fetched": "2026-12-14T14:40:35.972Z",
+   "fetched": "2026-12-15T11:44:40.048Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/61.json"
@@ -2302,7 +2281,7 @@
     "lon": 9.5,
     "elevFt": 2450
    },
-   "fetched": "2026-12-14T14:40:36.298Z",
+   "fetched": "2026-12-15T11:44:40.463Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/62.json"
@@ -2319,7 +2298,7 @@
     "lon": 11.48,
     "elevFt": 1550
    },
-   "fetched": "2026-12-14T14:40:36.580Z",
+   "fetched": "2026-12-15T11:44:40.850Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/63.json"
@@ -2336,7 +2315,7 @@
     "lon": 12.33,
     "elevFt": 1790
    },
-   "fetched": "2026-12-14T14:40:36.885Z",
+   "fetched": "2026-12-15T11:44:41.272Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/64.json"
@@ -2353,7 +2332,7 @@
     "lon": 9.17,
     "elevFt": 1360
    },
-   "fetched": "2026-12-14T14:40:37.202Z",
+   "fetched": "2026-12-15T11:44:41.864Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/71.json"
@@ -2370,7 +2349,7 @@
     "lon": 9.8,
     "elevFt": 1840
    },
-   "fetched": "2026-12-14T14:40:37.495Z",
+   "fetched": "2026-12-15T11:44:42.274Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/72.json"
@@ -2380,14 +2359,14 @@
    "name": "Westliche Donauniederung",
    "refAltFt": 1700,
    "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/gebietsvorhersagen_ballonsport/node_73",
-   "title": "Vorhersage ausgegeben 14.12.2026 11:00 UTC (ICON-EU 2026-12-14 06 UTC)",
+   "title": "Vorhersage ausgegeben 15.12.2026 11:00 UTC (ICON-EU 2026-12-15 06 UTC)",
    "station": {
     "name": "Neuburg/Donau",
     "lat": 48.73,
     "lon": 11.18,
     "elevFt": 1360
    },
-   "fetched": "2026-12-14T14:40:37.807Z",
+   "fetched": "2026-12-15T11:44:42.683Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/73.json"
@@ -2397,14 +2376,14 @@
    "name": "Südbayerisches Hügelland",
    "refAltFt": 1800,
    "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/gebietsvorhersagen_ballonsport/node_74",
-   "title": "Vorhersage ausgegeben 14.12.2026 11:00 UTC (ICON-EU 2026-12-14 06 UTC)",
+   "title": "Vorhersage ausgegeben 15.12.2026 11:00 UTC (ICON-EU 2026-12-15 06 UTC)",
    "station": {
     "name": "Landshut",
     "lat": 48.55,
     "lon": 12.15,
     "elevFt": 1340
    },
-   "fetched": "2026-12-14T14:40:38.095Z",
+   "fetched": "2026-12-15T11:44:43.263Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/74.json"
@@ -2421,7 +2400,7 @@
     "lon": 12.58,
     "elevFt": 1100
    },
-   "fetched": "2026-12-14T14:40:38.486Z",
+   "fetched": "2026-12-15T11:44:43.867Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/75.json"
@@ -2438,7 +2417,7 @@
     "lon": 13.13,
     "elevFt": 1960
    },
-   "fetched": "2026-12-14T14:40:38.779Z",
+   "fetched": "2026-12-15T11:44:44.470Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/76.json"
@@ -2455,7 +2434,7 @@
     "lon": 10.32,
     "elevFt": 2280
    },
-   "fetched": "2026-12-14T14:40:39.098Z",
+   "fetched": "2026-12-15T11:44:44.846Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/81.json"
@@ -2472,7 +2451,7 @@
     "lon": 11.7,
     "elevFt": 2300
    },
-   "fetched": "2026-12-14T14:40:39.510Z",
+   "fetched": "2026-12-15T11:44:45.266Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/82.json"
@@ -2489,7 +2468,7 @@
     "lon": 10.28,
     "elevFt": 3450
    },
-   "fetched": "2026-12-14T14:40:39.920Z",
+   "fetched": "2026-12-15T11:44:45.668Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/83.json"
@@ -2506,7 +2485,7 @@
     "lon": 11.87,
     "elevFt": 2860
    },
-   "fetched": "2026-12-14T14:40:40.212Z",
+   "fetched": "2026-12-15T11:44:46.273Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/84.json"
@@ -2523,7 +2502,7 @@
     "lon": 7.78,
     "elevFt": 10
    },
-   "fetched": "2026-12-14T14:38:41.591Z",
+   "fetched": "2026-12-15T11:44:14.522Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/01.json"
@@ -2540,7 +2519,7 @@
     "lon": 8.7,
     "elevFt": 0
    },
-   "fetched": "2026-12-14T14:38:41.992Z",
+   "fetched": "2026-12-15T11:44:14.992Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/02.json"
@@ -2557,7 +2536,7 @@
     "lon": 9.95,
     "elevFt": 70
    },
-   "fetched": "2026-12-14T14:38:42.473Z",
+   "fetched": "2026-12-15T11:44:15.422Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/03.json"
@@ -2574,7 +2553,7 @@
     "lon": 10.42,
     "elevFt": 130
    },
-   "fetched": "2026-12-14T14:38:42.815Z",
+   "fetched": "2026-12-15T11:44:15.871Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/04.json"
@@ -2591,7 +2570,7 @@
     "lon": 8.8,
     "elevFt": 10
    },
-   "fetched": "2026-12-14T14:38:43.127Z",
+   "fetched": "2026-12-15T11:44:16.284Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/05.json"
@@ -2608,7 +2587,7 @@
     "lon": 10.57,
     "elevFt": 190
    },
-   "fetched": "2026-12-14T14:38:43.467Z",
+   "fetched": "2026-12-15T11:44:16.714Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/06.json"
@@ -2617,7 +2596,7 @@
    "id": "07",
    "name": "Westliches Niedersachsen",
    "refAltFt": 300,
-   "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/gebietsvorhersagen_ballonsport/node_07.html",
+   "source": "https://www.dwd.de/DE/fachnutzer/luftfahrt/teaser/gebietsvorhersagen_ballonsport/node_07",
    "title": "Gebietsvorhersagen für Ballonsport",
    "station": {
     "name": "Diepholz",
@@ -2625,7 +2604,7 @@
     "lon": 8.37,
     "elevFt": 110
    },
-   "fetched": "2026-12-14T14:39:09.401Z",
+   "fetched": "2026-12-15T11:44:17.150Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/07.json"
@@ -2642,7 +2621,7 @@
     "lon": 10.23,
     "elevFt": 230
    },
-   "fetched": "2026-12-14T14:39:09.839Z",
+   "fetched": "2026-12-15T11:44:17.591Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/08.json"
@@ -2659,7 +2638,7 @@
     "lon": 8.35,
     "elevFt": 290
    },
-   "fetched": "2026-12-14T14:39:10.291Z",
+   "fetched": "2026-12-15T11:44:17.997Z",
    "blocks": 4,
    "cells": 189,
    "file": "data/dwd/balloon/09.json"
@@ -2683,7 +2662,7 @@
   }
  ],
  "metar": {
-  "generated": "2026-12-14T14:40:40.335Z",
+  "generated": "2026-12-15T11:44:46.395Z",
   "via": "awc",
   "stations": 82,
   "tafs": 70,
